@@ -1,0 +1,19 @@
+=== RAPPORT DE PROCESSUS ETL ===
+Date d'exécution: 2026-01-06 08:59:03
+Durée totale: 1.41 secondes
+
+DONNÉES EXTRACTÉES:
+  - joueurs: 100 lignes
+  - matchs: 154 lignes
+  - tournois: 42 lignes
+  - points: 545 lignes
+  - equipes: 60 lignes
+
+TABLES CHARGÉES DANS LE DATA WAREHOUSE:
+  - dim_temps
+  - dim_joueur
+  - dim_tournoi
+  - dim_equipe
+  - dim_type_point
+  - fait_matchs
+  - fait_points

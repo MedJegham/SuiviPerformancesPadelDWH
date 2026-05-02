@@ -1,0 +1,32 @@
+# Requirements pour le projet Data Warehouse Padel
+# Conforme au cahier des charges
+
+# ETL - pygramETL (obligatoire selon le cahier des charges)
+pygrametl>=2.7.0
+
+# Base de données PostgreSQL
+psycopg2-binary>=2.9.0
+
+# Traitement de données
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualisation (obligatoire selon le cahier des charges)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Web scraping (pour améliorer le projet)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Utilitaires
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Logging et configuration
+pyyaml>=6.0
+
+# Validation des données
+email-validator>=2.0.0
+

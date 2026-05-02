@@ -1,0 +1,155 @@
+id_match,date,heure,id_tournoi,id_equipe1,id_equipe2,score_equipe1,score_equipe2,gagnant,id_arbitre,duree_min,terrain,categorie,score,score_info,score_valid,sets_joueur1,sets_joueur2,total_sets,gagnant_valide,diff_sets,intensite,match_uid,date_year,date_month,date_quarter,date_week,date_day,date_weekday,date_is_weekend,date_season
+1,2024-03-15,14:00,1,1,2,6-4 6-3,,1,9,85,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a5c59f88b2082f48,2024,3,1,11,15,5,False,Printemps
+2,2024-03-15,15:30,1,3,4,7-5 4-6 7-6,,3,8,120,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,8b3c66e57975e19b,2024,3,1,11,15,5,False,Printemps
+3,2024-03-16,10:00,1,5,6,6-2 6-1,,5,9,70,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1dfb9663d6f91673,2024,3,1,11,16,6,True,Printemps
+4,2024-03-16,11:30,1,7,8,6-4 6-4,,7,8,80,Court 3,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fd4013c3747ed479,2024,3,1,11,16,6,True,Printemps
+5,2024-03-16,16:00,1,1,5,4-6 6-3 6-4,,1,10,110,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,eddaf2a321915654,2024,3,1,11,16,6,True,Printemps
+6,2024-03-17,14:00,1,1,7,6-3 6-2,,1,9,75,Court Central,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fcdb111834fe275b,2024,3,1,11,17,7,True,Printemps
+7,2024-04-05,09:00,2,2,4,6-1 6-0,,2,8,60,Court Principal,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,621597904678d48e,2024,4,2,14,5,5,False,Printemps
+8,2024-04-05,10:30,2,8,6,7-6 6-4,,8,7,95,Court 2,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a948d7da20ce8114,2024,4,2,14,5,5,False,Printemps
+9,2024-04-06,14:00,2,2,8,6-4 3-6 7-5,,2,10,105,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,9106a7c68d0ce3f0,2024,4,2,14,6,6,True,Printemps
+10,2024-05-10,10:00,3,4,6,6-2 6-3,,4,9,70,Court Plage,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,bad215475e07fb57,2024,5,2,19,10,5,False,Printemps
+11,2024-05-11,11:00,3,3,7,6-4 7-5,,3,8,85,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ebf0c681d21c05b8,2024,5,2,19,11,6,True,Printemps
+12,2024-05-12,15:00,3,4,3,7-6 6-4,,4,10,100,Court Plage,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,08e4c852926c1a16,2024,5,2,19,12,7,True,Printemps
+13,2024-05-12,16:30,3,2,5,6-3 6-2,,2,9,75,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,cd30e0d010dff3f2,2024,5,2,19,12,7,True,Printemps
+14,2024-06-01,09:30,4,1,7,6-2 6-1,,1,8,65,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,5bb304f4ec0dac90,2024,6,2,22,1,6,True,Été
+15,2024-06-01,11:00,4,3,6,6-4 6-3,,3,7,80,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fe5bb95c2c6f7635,2024,6,2,22,1,6,True,Été
+16,2024-06-15,10:00,5,5,9,6-3 6-2,,5,9,75,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,11d017534eba1fc2,2024,6,2,24,15,6,True,Été
+17,2024-06-15,14:00,5,11,13,7-5 6-4,,11,8,90,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,dc56e8f99f4b8155,2024,6,2,24,15,6,True,Été
+18,2024-06-16,10:00,5,5,11,6-4 3-6 6-3,,5,10,105,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e4bcd92d28653a9f,2024,6,2,24,16,7,True,Été
+19,2024-07-05,09:00,6,6,10,6-2 6-1,,6,7,70,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c2f8797624fcc62e,2024,7,3,27,5,5,False,Été
+20,2024-07-05,11:00,6,12,14,6-4 6-3,,12,8,80,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,edca87c087e8fc11,2024,7,3,27,5,5,False,Été
+21,2024-07-06,14:00,6,6,12,7-6 6-4,,6,9,95,Court Central,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,9ce7949b114e6cda,2024,7,3,27,6,6,True,Été
+22,2024-08-12,10:00,7,9,15,6-3 6-2,,9,8,75,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,84e8a4ee1e8d6819,2024,8,3,33,12,1,False,Été
+23,2024-08-12,14:00,7,17,19,6-4 7-5,,17,9,90,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7cc17f9c7ea18f59,2024,8,3,33,12,1,False,Été
+24,2024-08-13,10:00,7,21,23,6-2 6-1,,21,7,70,Court 3,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,db5318e7a0d70466,2024,8,3,33,13,2,False,Été
+25,2024-08-13,15:00,7,9,17,4-6 6-3 6-4,,9,10,110,Court Principal,Demi-finale,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ccf90d6bc7469329,2024,8,3,33,13,2,False,Été
+26,2024-08-14,14:00,7,9,21,6-4 6-3,,9,8,85,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b1a30b5a850c73c5,2024,8,3,33,14,3,False,Été
+27,2024-09-10,10:00,1,16,18,6-2 6-3,,16,7,75,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ce676596c5cf0abd,2024,9,3,37,10,2,False,Automne
+28,2024-09-10,14:00,1,20,22,6-4 6-2,,20,8,80,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,90054ab35aed74a1,2024,9,3,37,10,2,False,Automne
+29,2024-09-11,11:00,1,24,4,7-5 6-4,,24,9,90,Court 3,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ca3deb7eea9a6317,2024,9,3,37,11,3,False,Automne
+30,2024-09-11,16:00,1,16,20,6-3 4-6 6-4,,16,10,105,Court Central,Demi-finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1b233412d0bd0303,2024,9,3,37,11,3,False,Automne
+31,2024-09-12,15:00,1,16,24,6-4 6-2,,16,8,85,Court Central,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1c1a558b17831def,2024,9,3,37,12,4,False,Automne
+32,2024-10-05,09:00,2,1,3,6-3 6-1,,1,7,70,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1da3e982eac0a084,2024,10,4,40,5,6,True,Automne
+33,2024-10-05,11:00,2,5,7,6-4 7-5,,5,8,90,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e68850f226b441ab,2024,10,4,40,5,6,True,Automne
+34,2024-10-06,10:00,2,9,11,6-2 6-3,,9,9,75,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,47ebaef5f177bf75,2024,10,4,40,6,7,True,Automne
+35,2024-10-06,14:00,2,1,5,7-6 4-6 6-3,,1,10,110,Court Principal,Demi-finale,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,574e7b2adedd999f,2024,10,4,40,6,7,True,Automne
+36,2024-10-07,15:00,2,1,9,6-4 6-3,,1,8,85,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,81d13c87201f69f4,2024,10,4,41,7,1,False,Automne
+37,2024-11-01,10:00,10,26,28,6-3 6-2,,26,7,75,Court Principal,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fde94923ee0966cc,2024,11,4,44,1,5,False,Automne
+38,2024-11-01,11:30,10,30,32,6-4 7-5,,30,8,90,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,2850ca788c08bac5,2024,11,4,44,1,5,False,Automne
+39,2024-11-02,10:00,10,26,30,7-6 4-6 6-3,,26,9,110,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,8feda4d29501285f,2024,11,4,44,2,6,True,Automne
+40,2024-11-15,09:00,11,27,29,6-2 6-1,,27,7,70,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,62ddf8ca43c5d8cd,2024,11,4,46,15,5,False,Automne
+41,2024-11-15,10:30,11,31,33,6-4 6-3,,31,8,80,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,239a8c6e1e254ae0,2024,11,4,46,15,5,False,Automne
+42,2024-11-16,14:00,11,35,37,6-3 7-5,,35,9,90,Court Principal,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ee1308c4752b956a,2024,11,4,46,16,6,True,Automne
+43,2024-11-16,15:30,11,38,40,6-2 6-4,,38,10,85,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,42e886c4ee2fb83b,2024,11,4,46,16,6,True,Automne
+44,2024-11-17,14:00,11,27,31,6-4 6-2,,27,8,85,Court Principal,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,0a9618706cc4574a,2024,11,4,46,17,7,True,Automne
+45,2024-12-05,09:00,12,1,3,6-3 6-1,,1,1,75,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,023be5487de69ba6,2024,12,4,49,5,4,False,Hiver
+46,2024-12-05,10:30,12,5,7,7-5 6-4,,5,2,95,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7d1571c1bc7ce82e,2024,12,4,49,5,4,False,Hiver
+47,2024-12-05,14:00,12,9,11,6-2 6-3,,9,3,80,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7283e3be0d1e2591,2024,12,4,49,5,4,False,Hiver
+48,2024-12-06,09:00,12,4,6,6-4 6-3,,4,4,85,Court Central,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,aaeb4ce0b41274a2,2024,12,4,49,6,5,False,Hiver
+49,2024-12-06,10:30,12,8,10,6-3 7-5,,8,5,90,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,dd16e947484e08bc,2024,12,4,49,6,5,False,Hiver
+50,2024-12-06,14:00,12,12,14,6-2 6-1,,12,6,75,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,d6772128bd9f3ccd,2024,12,4,49,6,5,False,Hiver
+51,2024-12-07,10:00,12,1,5,4-6 6-3 6-4,,1,1,110,Court Central,Demi-finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ae01360000627b2d,2024,12,4,49,7,6,True,Hiver
+52,2024-12-07,11:30,12,9,15,6-4 7-6,,9,2,100,Court 1,Demi-finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,918f3b377ff656f0,2024,12,4,49,7,6,True,Hiver
+53,2024-12-07,15:00,12,4,8,6-3 6-2,,4,3,85,Court Central,Demi-finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,f3aece0390a37f93,2024,12,4,49,7,6,True,Hiver
+54,2024-12-08,14:00,12,1,9,6-4 6-3,,1,1,90,Court Central,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7f575de25260f698,2024,12,4,49,8,7,True,Hiver
+55,2024-12-08,15:30,12,4,12,7-6 6-4,,4,2,95,Court Central,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,f028f54d7dd17971,2024,12,4,49,8,7,True,Hiver
+56,2025-01-10,10:00,1,26,28,6-3 6-2,,26,7,80,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,05c8f10d885ca345,2025,1,1,2,10,5,False,Hiver
+57,2025-01-10,11:30,1,30,32,6-4 6-3,,30,8,85,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,41a5142c60a3ec9a,2025,1,1,2,10,5,False,Hiver
+58,2025-01-11,10:00,1,34,36,6-2 6-1,,34,9,75,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,de1f727d284732a5,2025,1,1,2,11,6,True,Hiver
+59,2025-01-11,14:00,1,38,40,6-4 7-5,,38,10,95,Court Principal,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,f80ade6dd6107807,2025,1,1,2,11,6,True,Hiver
+60,2025-01-12,15:00,1,26,34,6-3 4-6 6-4,,26,7,110,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c3d206ea4068d9e0,2025,1,1,2,12,7,True,Hiver
+61,2025-02-05,09:00,2,27,29,6-2 6-3,,27,8,80,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,8ae83ccf6126cf68,2025,2,1,6,5,3,False,Hiver
+62,2025-02-05,10:30,2,31,33,6-4 6-2,,31,9,85,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,02e7c897f51c5855,2025,2,1,6,5,3,False,Hiver
+63,2025-02-06,14:00,2,35,37,6-3 7-5,,35,10,90,Court Principal,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,29d7211bc0df8fcc,2025,2,1,6,6,4,False,Hiver
+64,2025-02-07,15:00,2,27,31,7-6 6-4,,27,8,100,Court Principal,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1b5690579059ecad,2025,2,1,6,7,5,False,Hiver
+65,2025-03-15,10:00,3,1,26,6-4 6-3,,1,1,85,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,87adfe089cd4f00a,2025,3,1,11,15,6,True,Printemps
+66,2025-03-15,11:30,3,5,30,6-3 6-2,,5,2,80,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ce32dcfe1ed3a99a,2025,3,1,11,15,6,True,Printemps
+67,2025-03-16,10:00,3,7,32,6-4 6-3,,7,3,85,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c6a9898d9e2e88f5,2025,3,1,11,16,7,True,Printemps
+68,2025-03-16,14:00,3,9,34,7-5 6-4,,9,4,95,Court Plage,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,39bbec413b1e2b1c,2025,3,1,11,16,7,True,Printemps
+69,2025-03-17,15:00,3,1,5,6-4 6-2,,1,1,90,Court Plage,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1255b5c13f709eb8,2025,3,1,12,17,1,False,Printemps
+70,2025-04-10,09:00,16,26,28,6-2 6-1,,26,7,70,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,cd1c534910758701,2025,4,2,15,10,4,False,Printemps
+71,2025-04-10,10:30,16,30,32,6-4 6-3,,30,8,85,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,bdfc62f63a219060,2025,4,2,15,10,4,False,Printemps
+72,2025-04-11,09:00,16,34,36,6-3 6-2,,34,9,80,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,0ff6cbe458a965ff,2025,4,2,15,11,5,False,Printemps
+73,2025-04-11,14:00,16,38,40,7-6 6-4,,38,10,100,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,5331d70a7303127e,2025,4,2,15,11,5,False,Printemps
+74,2025-04-12,10:00,16,27,29,6-2 6-3,,27,7,75,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,59ff60914f4df33f,2025,4,2,15,12,6,True,Printemps
+75,2025-04-12,11:30,16,31,33,6-4 6-2,,31,8,85,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,937f920b6414dd92,2025,4,2,15,12,6,True,Printemps
+76,2025-04-13,14:00,16,26,34,6-3 4-6 6-4,,26,9,110,Court Central,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1a2183cd19c1bb78,2025,4,2,15,13,7,True,Printemps
+77,2025-04-13,15:30,16,27,31,7-6 6-4,,27,10,100,Court Central,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,914af9e708dd1f4a,2025,4,2,15,13,7,True,Printemps
+78,2025-05-01,09:00,17,42,44,6-3 6-2,,42,7,80,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e59e088707ad052c,2025,5,2,18,1,4,False,Printemps
+79,2025-05-01,10:30,17,46,48,6-4 7-5,,46,8,95,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,f0af80caa1c8d877,2025,5,2,18,1,4,False,Printemps
+80,2025-05-02,10:00,17,50,52,6-2 6-3,,50,9,75,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c0974a3a94d0f9b5,2025,5,2,18,2,5,False,Printemps
+81,2025-05-02,14:00,17,54,56,6-4 6-3,,54,10,85,Court B,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,6a32b2cbe0c0cee4,2025,5,2,18,2,5,False,Printemps
+82,2025-05-03,15:00,17,42,50,6-3 6-2,,42,7,90,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c4e3f18663b9114a,2025,5,2,18,3,6,True,Printemps
+83,2025-06-15,09:00,18,1,3,6-4 6-3,,1,1,85,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,436798d526bcb802,2025,6,2,24,15,7,True,Été
+84,2025-06-15,10:30,18,5,7,6-3 6-2,,5,2,80,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7561a3226ddb2380,2025,6,2,24,15,7,True,Été
+85,2025-06-16,10:00,18,9,11,6-2 6-1,,9,3,70,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,9bc2b5687c790217,2025,6,2,25,16,1,False,Été
+86,2025-06-16,14:00,18,13,15,6-4 7-5,,13,4,95,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a694cdad0e3f0c91,2025,6,2,25,16,1,False,Été
+87,2025-06-17,15:00,18,1,5,7-6 4-6 6-3,,1,1,110,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,469f12f0285ac615,2025,6,2,25,17,2,False,Été
+88,2025-07-10,09:00,19,4,6,6-3 6-2,,4,5,80,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e7f3be1a417dab21,2025,7,3,28,10,4,False,Été
+89,2025-07-10,10:30,19,8,10,6-4 6-3,,8,6,85,Court Plage,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fdc90d6daa55f180,2025,7,3,28,10,4,False,Été
+90,2025-07-11,10:00,19,12,14,6-2 6-1,,12,7,70,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,d619476bd890133c,2025,7,3,28,11,5,False,Été
+91,2025-07-11,14:00,19,16,18,6-4 7-5,,16,8,95,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e69666e95106b4e3,2025,7,3,28,11,5,False,Été
+92,2025-07-12,15:00,19,4,12,6-3 6-2,,4,9,90,Court Plage,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b05ac2e2edda2136,2025,7,3,28,12,6,True,Été
+93,2025-08-05,09:00,20,1,26,6-4 6-3,,1,1,85,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,e316bd260bbfa5bb,2025,8,3,32,5,2,False,Été
+94,2025-08-05,10:30,20,5,30,6-3 6-2,,5,2,80,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,57882416f4acdd49,2025,8,3,32,5,2,False,Été
+95,2025-08-06,10:00,20,9,34,6-2 6-1,,9,3,70,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,6e088d7f650b50e3,2025,8,3,32,6,3,False,Été
+96,2025-08-06,14:00,20,13,38,6-4 7-5,,13,4,95,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,116193fd56c826de,2025,8,3,32,6,3,False,Été
+97,2025-08-07,10:00,20,4,27,6-3 6-2,,4,5,80,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,91e4ed4f07c21375,2025,8,3,32,7,4,False,Été
+98,2025-08-07,11:30,20,8,31,6-4 6-3,,8,6,85,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,d90ab98906e71717,2025,8,3,32,7,4,False,Été
+99,2025-08-08,14:00,20,1,9,6-4 6-3,,1,1,90,Court Central,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c588abad98fa62bf,2025,8,3,32,8,5,False,Été
+100,2025-08-08,15:30,20,4,8,7-6 6-4,,4,2,95,Court Central,Finale Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ecfbb3c4114e0bad,2025,8,3,32,8,5,False,Été
+101,2025-09-10,09:00,21,2,4,6-3 6-1,,2,3,75,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,5d893758e1307bb1,2025,9,3,37,10,3,False,Automne
+102,2025-09-10,10:30,21,6,8,6-4 7-5,,6,4,95,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ca34e88438a53486,2025,9,3,37,10,3,False,Automne
+103,2025-09-11,10:00,21,10,12,6-2 6-3,,10,5,75,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,521400d20a795dda,2025,9,3,37,11,4,False,Automne
+104,2025-09-11,14:00,21,14,16,6-4 6-3,,14,6,85,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b480f12679ecde43,2025,9,3,37,11,4,False,Automne
+105,2025-09-12,15:00,21,2,6,7-6 4-6 6-3,,2,7,110,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,24a6af7b6c708805,2025,9,3,37,12,5,False,Automne
+106,2025-10-15,09:00,22,1,47,6-4 6-3,,1,1,85,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c5081db5a759d761,2025,10,4,42,15,3,False,Automne
+107,2025-10-15,10:30,22,3,49,6-3 6-2,,3,2,80,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,0b0386dc3e0c6aa8,2025,10,4,42,15,3,False,Automne
+108,2025-10-16,10:00,22,5,51,6-2 6-1,,5,3,70,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,2de4bcb969475c14,2025,10,4,42,16,4,False,Automne
+109,2025-10-16,14:00,22,7,53,6-4 7-5,,7,4,95,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c962b4360af29806,2025,10,4,42,16,4,False,Automne
+110,2025-10-17,10:00,22,9,55,6-3 6-2,,9,5,80,Court Plage,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,2f63703a2aa1fad3,2025,10,4,42,17,5,False,Automne
+111,2025-10-17,14:00,22,11,57,6-4 6-3,,11,6,85,Court Plage,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,1f9bcf389891f528,2025,10,4,42,17,5,False,Automne
+112,2025-10-18,15:00,22,1,3,6-4 6-3,,1,1,90,Court Plage,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a72f8f46e3d0ae13,2025,10,4,42,18,6,True,Automne
+113,2025-11-05,09:00,23,15,17,6-3 6-2,,15,7,80,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b333810c0a7142a7,2025,11,4,45,5,3,False,Automne
+114,2025-11-05,10:30,23,19,21,6-4 7-5,,19,8,95,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,3ad95554b618c1c7,2025,11,4,45,5,3,False,Automne
+115,2025-11-06,10:00,23,23,25,6-2 6-3,,23,9,75,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,91fec19bb7f286eb,2025,11,4,45,6,4,False,Automne
+116,2025-11-06,14:00,23,27,29,6-4 6-3,,27,10,85,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,40f0cff29ede8a37,2025,11,4,45,6,4,False,Automne
+117,2025-11-07,15:00,23,15,19,6-3 6-2,,15,7,90,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,d43b6aa21feebdbf,2025,11,4,45,7,5,False,Automne
+118,2025-11-20,09:00,24,31,33,6-4 6-3,,31,1,85,Court Central,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,3e6a3f5287ec8238,2025,11,4,47,20,4,False,Automne
+119,2025-11-20,10:30,24,35,37,6-3 6-2,,35,2,80,Court 1,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,cbee48d4a11006f2,2025,11,4,47,20,4,False,Automne
+120,2025-11-21,10:00,24,39,41,6-2 6-1,,39,3,70,Court 2,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7f18e43aad93d101,2025,11,4,47,21,5,False,Automne
+121,2025-11-21,14:00,24,43,45,6-4 7-5,,43,4,95,Court Central,Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,d235e16f84315754,2025,11,4,47,21,5,False,Automne
+122,2025-11-22,15:00,24,31,39,6-3 6-2,,31,1,90,Court Central,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,438c37a3562c9056,2025,11,4,47,22,6,True,Automne
+123,2025-12-10,09:00,25,46,48,6-4 6-3,,46,5,85,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,84946e60c8a46010,2025,12,4,50,10,3,False,Hiver
+124,2025-12-10,10:30,25,50,52,6-3 6-2,,50,6,80,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,3dae465282dac1d6,2025,12,4,50,10,3,False,Hiver
+125,2025-12-11,10:00,25,54,56,6-2 6-1,,54,7,70,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ca34a3ac821312e9,2025,12,4,50,11,4,False,Hiver
+126,2025-12-11,14:00,25,58,60,6-4 7-5,,58,8,95,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,456d88042613bedd,2025,12,4,50,11,4,False,Hiver
+127,2025-12-12,15:00,25,46,54,6-3 6-2,,46,9,90,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,7fa6a214d931443a,2025,12,4,50,12,5,False,Hiver
+128,2025-12-20,09:00,26,62,64,6-4 6-3,,62,10,85,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,18d32956737a1a4c,2025,12,4,51,20,6,True,Hiver
+129,2025-12-20,10:30,26,66,68,6-3 6-2,,66,11,80,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,2ff0792168cf275e,2025,12,4,51,20,6,True,Hiver
+130,2025-12-21,10:00,26,70,72,6-2 6-1,,70,12,70,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c6a13180d734e984,2025,12,4,51,21,7,True,Hiver
+131,2025-12-21,14:00,26,74,76,6-4 7-5,,74,13,95,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,667bffa5b2cddfdd,2025,12,4,51,21,7,True,Hiver
+132,2025-12-22,15:00,26,62,70,6-3 6-2,,62,14,90,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,33d5c9ae0345107b,2025,12,4,52,22,1,False,Hiver
+133,2026-03-15,09:00,27,1,26,6-4 6-3,,1,1,85,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,cd1cb3f2034c8e75,2026,3,1,11,15,7,True,Printemps
+134,2026-03-15,10:30,27,5,30,6-3 6-2,,5,2,80,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ba592909c42a3f5c,2026,3,1,11,15,7,True,Printemps
+135,2026-03-16,10:00,27,9,34,6-2 6-1,,9,3,70,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,0c065caa3a2f473a,2026,3,1,12,16,1,False,Printemps
+136,2026-03-16,14:00,27,13,38,6-4 7-5,,13,4,95,Court Central,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,8499bb64119487a0,2026,3,1,12,16,1,False,Printemps
+137,2026-03-17,10:00,27,4,27,6-3 6-2,,4,5,80,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,2c29ecee5137c12d,2026,3,1,12,17,2,False,Printemps
+138,2026-03-17,14:00,27,8,31,6-4 6-3,,8,6,85,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,20e9d50e7002bd4d,2026,3,1,12,17,2,False,Printemps
+139,2026-03-18,15:00,27,1,9,6-4 6-3,,1,1,90,Court Central,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,feb921965b50f160,2026,3,1,12,18,3,False,Printemps
+140,2026-04-10,09:00,28,2,4,6-3 6-1,,2,7,75,Court A,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a4a25345b1284bed,2026,4,2,15,10,5,False,Printemps
+141,2026-04-10,10:30,28,6,8,6-4 7-5,,6,8,95,Court B,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fc851b83a49a1b24,2026,4,2,15,10,5,False,Printemps
+142,2026-04-11,10:00,28,10,12,6-2 6-3,,10,9,75,Court A,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,6a722e82e573b680,2026,4,2,15,11,6,True,Printemps
+143,2026-04-11,14:00,28,14,16,6-4 6-3,,14,10,85,Court B,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,af217e236925da15,2026,4,2,15,11,6,True,Printemps
+144,2026-04-12,15:00,28,2,6,7-6 4-6 6-3,,2,7,110,Court Principal,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b7d93a9f8fcda39e,2026,4,2,15,12,7,True,Printemps
+145,2026-06-01,09:00,29,1,47,6-4 6-3,,1,1,85,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,59fc1e2297c9ae92,2026,6,2,23,1,1,False,Été
+146,2026-06-01,10:30,29,3,49,6-3 6-2,,3,2,80,Court Plage,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,ea983577148fe225,2026,6,2,23,1,1,False,Été
+147,2026-06-02,10:00,29,5,51,6-2 6-1,,5,3,70,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,c2b7786acc1e1f9d,2026,6,2,23,2,2,False,Été
+148,2026-06-02,14:00,29,7,53,6-4 7-5,,7,4,95,Court Plage,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,b49dbb3cae34adcc,2026,6,2,23,2,2,False,Été
+149,2026-06-03,15:00,29,1,3,6-4 6-3,,1,1,90,Court Plage,Finale Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,fb422ae6bdf75188,2026,6,2,23,3,3,False,Été
+150,2026-06-15,09:00,30,15,17,6-3 6-2,,15,5,80,Court 1,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,a2a76157fde9f631,2026,6,2,25,15,1,False,Été
+151,2026-06-15,10:30,30,19,21,6-4 7-5,,19,6,95,Court 2,Hommes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,10367679bf7245ec,2026,6,2,25,15,1,False,Été
+152,2026-06-16,10:00,30,23,25,6-2 6-3,,23,7,75,Court 1,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,3e8a34ff04dd326f,2026,6,2,25,16,2,False,Été
+153,2026-06-16,14:00,30,27,29,6-4 6-3,,27,8,85,Court 2,Femmes,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,5bdf5a707433edbf,2026,6,2,25,16,2,False,Été
+154,2026-06-17,15:00,30,15,19,6-3 6-2,,15,9,90,Court Principal,Finale Mixte,,"{'valid': False, 'sets': [], 'winner': None}",False,0,0,0,False,0,Équilibré,3ad914f305ce9052,2026,6,2,25,17,3,False,Été

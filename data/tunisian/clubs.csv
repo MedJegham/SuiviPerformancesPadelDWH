@@ -1,0 +1,17 @@
+id_club,nom,ville,adresse,telephone,email,date_creation,nombre_courts,surface,entraineur_principal
+1,"Padel Club Tunis","Tunis","Les Berges du Lac","+216 71 234 567","contact@padelclubtunis.tn","2018-05-10",5,"Artificial Grass",1
+2,"Sousse Padel Academy","Sousse","Zone Touristique","+216 73 345 678","info@soussepadel.tn","2019-03-15",4,"Cement",6
+3,"Hammamet Beach Padel","Hammamet","Route de la Plage","+216 72 456 789","contact@hammametpadel.tn","2020-06-20",3,"Sand",4
+4,"Sfax Padel Center","Sfax","Route de l'Aéroport","+216 74 567 890","info@sfaxpadel.tn","2019-09-05",4,"Cement",2
+5,"Bizerte Padel Club","Bizerte","Port de Bizerte","+216 72 678 901","contact@bizertespadel.tn","2021-01-12",3,"Artificial Grass",5
+6,"Monastir Padel Club","Monastir","Zone hôtelière","+216 73 789 012","info@monastirpadel.tn","2020-08-18",2,"Sand",3
+7,"Nabeul Padel Club","Nabeul","Route de la Corniche","+216 72 890 123","contact@nabeulpadel.tn","2021-03-20",3,"Artificial Grass",4
+8,"Gafsa Padel Center","Gafsa","Zone Sportive","+216 76 901 234","info@gafsapadel.tn","2022-05-15",2,"Cement",5
+9,"Djerba Padel Resort","Djerba","Zone Touristique","+216 75 012 345","contact@djerbapadel.tn","2021-09-10",4,"Sand",6
+10,"Tozeur Padel Oasis","Tozeur","Zone Oasienne","+216 76 123 456","info@tozeurpadel.tn","2022-01-20",3,"Cement",5
+11,"Sidi Bouzid Padel Club","Sidi Bouzid","Centre-ville","+216 77 234 567","contact@sidibouzidpadel.tn","2022-03-15",2,"Artificial Grass",4
+12,"Kairouan Padel Center","Kairouan","Zone historique","+216 77 345 678","info@kairouanpadel.tn","2021-11-05",3,"Cement",3
+13,"Mahdia Padel Beach","Mahdia","Corniche","+216 73 456 789","contact@mahdiapadel.tn","2022-06-10",4,"Sand",6
+14,"Zarzis Padel Club","Zarzis","Zone touristique","+216 75 567 890","info@zarzispadel.tn","2022-04-25",3,"Sand",5
+15,"Kasserine Padel Center","Kasserine","Zone sportive","+216 77 678 901","contact@kasserinepadel.tn","2022-08-30",2,"Cement",4
+16,"Gabes Padel Club","Gabes","Route de la plage","+216 75 789 012","info@gabespadel.tn","2022-02-18",3,"Sand",3

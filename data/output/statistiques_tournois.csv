@@ -1,0 +1,26 @@
+id_tournoi,nom_tournoi,total_matchs,date_debut,date_fin,duree_moyenne,duree_totale,participants_uniques,surface,ville
+1,Championnat National de Padel 2024,16,2024-03-15,2025-01-12,88.75,1420,21,Artificial Grass,Tunis
+2,Tournoi de Sousse Open,12,2024-04-05,2025-02-07,87.08333333333333,1045,16,Cement,Sousse
+3,Hammamet Beach Tournament,9,2024-05-10,2025-03-17,85.0,765,12,Sand,Hammamet
+4,Coupe de la Capitale,2,2024-06-01,2024-06-01,72.5,145,4,Artificial Grass,Tunis
+5,Tournoi de Sfax,3,2024-06-15,2024-06-16,90.0,270,4,Cement,Sfax
+6,Tournoi Mixte Bizerte,3,2024-07-05,2024-07-06,81.66666666666667,245,4,Artificial Grass,Bizerte
+7,Monastir Summer Cup,5,2024-08-12,2024-08-14,86.0,430,6,Sand,Monastir
+10,Tournoi de Nabeul,3,2024-11-01,2024-11-02,91.66666666666667,275,4,Artificial Grass,Nabeul
+11,Coupe du Nord,5,2024-11-15,2024-11-17,82.0,410,8,Cement,Bizerte
+12,Tournoi International Tunis,11,2024-12-05,2024-12-08,89.0909090909091,980,13,Artificial Grass,Tunis
+16,Championnat National 2025,8,2025-04-10,2025-04-13,88.125,705,12,Artificial Grass,Tunis
+17,Tournoi de Bizerte Open,5,2025-05-01,2025-05-03,85.0,425,8,Artificial Grass,Bizerte
+18,Sousse Summer Tournament,5,2025-06-15,2025-06-17,88.0,440,8,Cement,Sousse
+19,Monastir Beach Open,5,2025-07-10,2025-07-12,84.0,420,8,Sand,Monastir
+20,Tournoi Elite Tunis,8,2025-08-05,2025-08-08,85.0,680,12,Artificial Grass,Tunis
+21,Coupe d'Automne,5,2025-09-10,2025-09-12,88.0,440,8,Cement,Sfax
+22,Tournoi International Hammamet,7,2025-10-15,2025-10-18,83.57142857142857,585,12,Sand,Hammamet
+23,Coupe d'Hiver Sfax,5,2025-11-05,2025-11-07,85.0,425,8,Cement,Sfax
+24,Tournoi Mixte Tunis,5,2025-11-20,2025-11-22,84.0,420,8,Artificial Grass,Tunis
+25,Championnat Jeunes,5,2025-12-10,2025-12-12,84.0,420,8,Cement,Sousse
+26,Tournoi de Noël,5,2025-12-20,2025-12-22,84.0,420,8,Artificial Grass,Bizerte
+27,Open de Printemps 2026,7,2026-03-15,2026-03-18,83.57142857142857,585,12,Artificial Grass,Tunis
+28,Tournoi de Pâques,5,2026-04-10,2026-04-12,88.0,440,8,Cement,Monastir
+29,Coupe de l'Été,5,2026-06-01,2026-06-03,84.0,420,8,Sand,Hammamet
+30,Tournoi Mixte Sousse,5,2026-06-15,2026-06-17,85.0,425,8,Cement,Sousse

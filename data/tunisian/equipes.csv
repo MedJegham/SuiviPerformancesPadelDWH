@@ -1,0 +1,63 @@
+id_equipe,joueur1_id,joueur2_id,nom_equipe,date_formation,statut,entraineur_id
+1,1,3,"Ben Ali - Hamdi","2023-01-15","Actif",1
+2,2,5,"Trabelsi - Bouzid","2023-02-20","Actif",1
+3,4,6,"Chaabane - Mansour","2023-03-10","Actif",2
+4,7,9,"Abid - Gharbi","2023-04-05","Actif",1
+5,8,10,"Zaier - Jlassi","2023-05-12","Actif",2
+6,11,13,"Mrad - Ferchichi","2023-06-01","Actif",1
+7,12,14,"Cherif - Baccouche","2023-07-15","Actif",2
+8,15,17,"Nasri - Khelifi","2023-08-20","Actif",1
+9,16,18,"Mezzi - Ben Youssef","2023-09-10","Actif",2
+10,19,21,"Ammar - Ben Salah","2023-10-05","Actif",1
+11,20,22,"Chouikh - Ben Amor","2023-11-12","Actif",2
+12,23,25,"Maaloul - Jebali","2023-12-01","Actif",1
+13,26,28,"Ben Romdhane - Ben Ayed","2024-01-10","Actif",1
+14,30,32,"Ben Aissa - Ben Youssef","2024-01-15","Actif",2
+15,34,36,"Ben Ali - Ben Hassine","2024-02-01","Actif",1
+16,38,40,"Ben Moussa - Ben Aissa","2024-02-10","Actif",2
+17,27,29,"Ben Ayed - Ben Moussa","2024-02-15","Actif",1
+18,31,33,"Chebbi - Ben Hassen","2024-03-01","Actif",2
+19,35,37,"Ben Salah - Ben Romdhane","2024-03-10","Actif",1
+20,39,41,"Ben Amor - Ben Moussa","2024-03-15","Actif",2
+21,42,44,"Ben Hassen - Ben Amor","2024-04-01","Actif",1
+22,26,30,"Ben Romdhane - Ben Aissa","2024-04-10","Actif",2
+23,28,32,"Ben Ayed - Ben Youssef","2024-04-15","Actif",1
+24,34,38,"Ben Ali - Ben Moussa","2024-05-01","Actif",2
+25,36,40,"Ben Hassine - Ben Aissa","2024-05-10","Actif",1
+26,27,31,"Ben Ayed - Chebbi","2024-05-15","Actif",2
+27,29,33,"Ben Moussa - Ben Hassen","2024-06-01","Actif",1
+28,35,39,"Ben Salah - Ben Amor","2024-06-10","Actif",2
+29,37,41,"Ben Romdhane - Ben Amor","2024-06-15","Actif",1
+30,42,45,"Ben Hassen - Ben Ali","2024-07-01","Actif",2
+31,46,48,"Ben Salah - Ben Romdhane","2024-07-15","Actif",1
+32,47,49,"Ben Hassine - Ben Ayed","2024-08-01","Actif",2
+33,50,52,"Chebbi - Ben Aissa","2024-08-15","Actif",1
+34,51,53,"Ben Moussa - Ben Hassen","2024-09-01","Actif",2
+35,54,56,"Ben Youssef - Ben Ali","2024-09-15","Actif",1
+36,55,57,"Ben Amor - Ben Salah","2024-10-01","Actif",2
+37,58,60,"Ben Hassine - Ben Ayed","2024-10-15","Actif",1
+38,59,61,"Ben Romdhane - Chebbi","2024-11-01","Actif",2
+39,62,64,"Ben Moussa - Ben Aissa","2024-11-15","Actif",1
+40,63,65,"Ben Hassen - Ben Youssef","2024-12-01","Actif",2
+41,66,68,"Ben Amor - Ben Salah","2024-12-15","Actif",1
+42,69,71,"Ben Hassine - Ben Ayed","2025-01-01","Actif",2
+43,70,72,"Ben Romdhane - Chebbi","2025-01-15","Actif",1
+44,73,75,"Ben Moussa - Ben Aissa","2025-02-01","Actif",2
+45,74,76,"Ben Hassen - Ben Youssef","2025-02-15","Actif",1
+46,77,79,"Ben Amor - Ben Salah","2025-03-01","Actif",2
+47,78,80,"Ben Hassine - Ben Ayed","2025-03-15","Actif",1
+48,81,83,"Ben Romdhane - Chebbi","2025-04-01","Actif",2
+49,82,84,"Ben Moussa - Ben Aissa","2025-04-15","Actif",1
+50,85,87,"Ben Hassen - Ben Youssef","2025-05-01","Actif",2
+51,86,88,"Ben Amor - Ben Salah","2025-05-15","Actif",1
+52,89,91,"Ben Hassine - Ben Ayed","2025-06-01","Actif",2
+53,90,92,"Ben Romdhane - Chebbi","2025-06-15","Actif",1
+54,93,95,"Ben Moussa - Ben Aissa","2025-07-01","Actif",2
+55,94,96,"Ben Hassen - Ben Youssef","2025-07-15","Actif",1
+56,97,99,"Ben Amor - Ben Salah","2025-08-01","Actif",2
+57,98,100,"Ben Hassine - Ben Ali","2025-08-15","Actif",1
+58,1,47,"Ben Ali - Ben Hassine","2025-09-01","Actif",2
+59,3,49,"Hamdi - Ben Ayed","2025-09-15","Actif",1
+60,5,51,"Bouzid - Ben Moussa","2025-10-01","Actif",2
+
+

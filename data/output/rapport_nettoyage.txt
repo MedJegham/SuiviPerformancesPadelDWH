@@ -1,0 +1,31 @@
+=== RAPPORT DE NETTOYAGE DES DONNÉES ===
+Date: 2026-01-06 08:58:58
+
+Joueurs nettoyés:
+  - Lignes: 100
+  - Colonnes: 13
+
+Matchs nettoyés:
+  - Lignes: 154
+  - Colonnes: 31
+  - Colonnes avec >20% valeurs manquantes:
+    * score_equipe2: 100.0%
+
+Tournois nettoyés:
+  - Lignes: 42
+  - Colonnes: 19
+
+Points nettoyés:
+  - Lignes: 545
+  - Colonnes: 17
+
+Statistiques joueurs:
+  - Lignes: 67
+  - Colonnes: 8
+
+Statistiques tournois:
+  - Lignes: 25
+  - Colonnes: 10
+
+TOTAL LIGNES: 933
+DATASETS: 6

@@ -1,0 +1,546 @@
+id_point,id_match,numero_jeu,numero_point,id_joueur_gagnant,type_point,zone_court,service_joueur,duree_point,coup_gagnant,erreur_adverse,type_point_valide,coup_gagnant_valide,erreur_adverse_valide,categorie_point,efficace,point_uid
+1,1,1,1,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,4eb90ba61276b0e2
+2,1,1,2,2,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,88660a6de4e76654
+3,1,1,3,1,Erreur Adverse,Zone 5,0,12,,Double Faute,True,True,True,Erreur adverse,False,82e7ab1e868d56ac
+4,1,1,4,1,Rally Gagnant,Zone 2,0,18,Smash,0,True,True,False,Attaque,True,bbcb71312114a5a4
+5,1,1,5,2,Service Ace,Zone 1,2,6,Service,0,True,True,False,Service,True,35f93594c8070845
+6,1,2,1,1,Rally Gagnant,Zone 4,1,20,Passing Shot,0,True,True,False,Attaque,True,d7b128f29541e1eb
+7,1,2,2,2,Erreur Adverse,Zone 6,0,10,,Filet,True,True,True,Erreur adverse,False,f61b292bf162f340
+8,1,2,3,1,Rally Gagnant,Zone 3,0,22,Bandeja,0,True,True,False,Attaque,True,c9b3156d88f4788a
+9,1,2,4,1,Service Ace,Zone 1,1,7,Service,0,True,True,False,Service,True,6c08bb0d03133aec
+10,1,3,1,2,Rally Gagnant,Zone 2,2,16,Volée,0,True,True,False,Attaque,True,92cdb0f54e71775b
+11,1,3,2,2,Erreur Adverse,Zone 4,0,9,,Sortie,True,True,True,Erreur adverse,False,d8ea93be9916dafb
+12,1,3,3,1,Rally Gagnant,Zone 5,0,19,Contre-paroi,0,True,True,False,Attaque,True,b2f2cb5a9f5d6632
+13,1,3,4,2,Service Ace,Zone 1,2,5,Service,0,True,True,False,Service,True,1664ad5e70dc126d
+14,1,3,5,1,Rally Gagnant,Zone 3,0,21,Amorti,0,True,True,False,Attaque,True,dea8e7bb6d1c9830
+15,1,4,1,1,Service Ace,Zone 1,1,6,Service,0,True,True,False,Service,True,7219ee9d9196c9f1
+16,1,4,2,2,Rally Gagnant,Zone 2,2,14,Volée,0,True,True,False,Attaque,True,da4c1d2bd679e8aa
+17,1,4,3,1,Rally Gagnant,Zone 4,1,17,Smash,0,True,True,False,Attaque,True,3f831ac707b867e5
+18,1,4,4,2,Erreur Adverse,Zone 6,0,11,,Sortie,True,True,True,Erreur adverse,False,e66c2d492f436d1a
+19,1,4,5,1,Service Ace,Zone 1,1,7,Service,0,True,True,False,Service,True,8c685c2986d8af41
+20,2,1,1,3,Rally Gagnant,Zone 3,3,19,Bandeja,0,True,True,False,Attaque,True,a6471b147e51f4d3
+21,2,1,2,4,Service Ace,Zone 1,4,8,Service,0,True,True,False,Service,True,8713817a861a3573
+22,2,1,3,3,Rally Gagnant,Zone 5,3,16,Volée,0,True,True,False,Attaque,True,06845319990bb8b0
+23,2,1,4,4,Erreur Adverse,Zone 2,0,13,,Double Faute,True,True,True,Erreur adverse,False,e17627715a0d3661
+24,2,1,5,3,Rally Gagnant,Zone 4,3,20,Passing Shot,0,True,True,False,Attaque,True,8407d5a29e93e3b6
+25,2,2,1,4,Service Ace,Zone 1,4,6,Service,0,True,True,False,Service,True,1ac72276ea753002
+26,2,2,2,3,Rally Gagnant,Zone 3,3,18,Smash,0,True,True,False,Attaque,True,e6a301a7d62dd2b6
+27,2,2,3,4,Rally Gagnant,Zone 5,4,15,Volée,0,True,True,False,Attaque,True,5c960b2e285107af
+28,2,2,4,3,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,ac7f5378905c3aed
+29,2,2,5,4,Service Ace,Zone 1,4,7,Service,0,True,True,False,Service,True,38f158234cbfaa0e
+30,2,3,1,3,Rally Gagnant,Zone 2,3,21,Amorti,0,True,True,False,Attaque,True,73c820382b295b2e
+31,3,1,1,5,Service Ace,Zone 1,5,9,Service,0,True,True,False,Service,True,133ffeb860736cb2
+32,3,1,2,6,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,69c142d9d9cbb89b
+33,3,1,3,5,Rally Gagnant,Zone 4,5,19,Smash,0,True,True,False,Attaque,True,c23c7fdf39fd2a4d
+34,3,1,4,6,Erreur Adverse,Zone 5,0,10,,Sortie,True,True,True,Erreur adverse,False,478bc328cefdeebf
+35,3,1,5,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,89c7a784bdf40d0e
+36,3,2,1,6,Rally Gagnant,Zone 2,6,16,Bandeja,0,True,True,False,Attaque,True,bcfcd98e5ab49c0d
+37,3,2,2,5,Rally Gagnant,Zone 4,5,18,Passing Shot,0,True,True,False,Attaque,True,3721721c101753ba
+38,3,2,3,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,2220178a6d449ba0
+39,3,2,4,5,Erreur Adverse,Zone 6,0,11,,Double Faute,True,True,True,Erreur adverse,False,6f77d11dfd08dde1
+40,3,2,5,6,Rally Gagnant,Zone 3,6,20,Volée,0,True,True,False,Attaque,True,e7d35a863fe97ed3
+41,4,1,1,7,Service Ace,Zone 1,7,8,Service,0,True,True,False,Service,True,96945c4c6b0f8351
+42,4,1,2,8,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,a2dd71ca508ab307
+43,4,1,3,7,Rally Gagnant,Zone 5,7,17,Smash,0,True,True,False,Attaque,True,4d9284d2419ed7b8
+44,4,1,4,8,Erreur Adverse,Zone 2,0,12,,Filet,True,True,True,Erreur adverse,False,657c4b0d6c163d07
+45,4,1,5,7,Service Ace,Zone 1,7,6,Service,0,True,True,False,Service,True,19e170914923740a
+46,4,2,1,8,Rally Gagnant,Zone 4,8,19,Bandeja,0,True,True,False,Attaque,True,dc7732565c78ffb9
+47,4,2,2,7,Rally Gagnant,Zone 2,7,16,Volée,0,True,True,False,Attaque,True,b468e1fd181bb18d
+48,4,2,3,8,Service Ace,Zone 1,8,7,Service,0,True,True,False,Service,True,4c65452cf64c3627
+49,4,2,4,7,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,6421e2544d5f13a7
+50,4,2,5,8,Rally Gagnant,Zone 3,8,18,Passing Shot,0,True,True,False,Attaque,True,1a9adc6881d294e7
+51,5,1,1,1,Service Ace,Zone 1,1,9,Service,0,True,True,False,Service,True,2f2e2c787515b622
+52,5,1,2,5,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,284a8b255e927b1b
+53,5,1,3,1,Rally Gagnant,Zone 5,1,20,Smash,0,True,True,False,Attaque,True,f4eba00517f56588
+54,5,1,4,5,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,b7e73116572b6b73
+55,5,1,5,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,9c095c3d4c54dd3b
+56,5,2,1,5,Rally Gagnant,Zone 4,5,17,Bandeja,0,True,True,False,Attaque,True,b2b5dacc6fe7c81e
+57,5,2,2,1,Rally Gagnant,Zone 2,1,15,Volée,0,True,True,False,Attaque,True,9b09097490a817a9
+58,5,2,3,5,Service Ace,Zone 1,5,7,Service,0,True,True,False,Service,True,871799f3329d0cea
+59,5,2,4,1,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,0949758744901a32
+60,5,2,5,5,Rally Gagnant,Zone 3,5,19,Passing Shot,0,True,True,False,Attaque,True,e1c0b1303e68d8c9
+61,5,3,1,1,Rally Gagnant,Zone 5,1,18,Amorti,0,True,True,False,Attaque,True,123d52a9397d785c
+62,5,3,2,5,Rally Gagnant,Zone 4,5,16,Volée,0,True,True,False,Attaque,True,ed9fb994d115275a
+63,5,3,3,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,3ccefb659a4aba43
+64,5,3,4,5,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,7dcfc9dc0df51ad0
+65,5,3,5,1,Rally Gagnant,Zone 3,1,21,Smash,0,True,True,False,Attaque,True,eeb8ccde230efc12
+66,6,1,1,1,Service Ace,Zone 1,1,7,Service,0,True,True,False,Service,True,4c50d95769c97dd6
+67,6,1,2,7,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,4b7ca3e3bfff16d9
+68,6,1,3,1,Rally Gagnant,Zone 5,1,19,Smash,0,True,True,False,Attaque,True,fa68b76232ceb49d
+69,6,1,4,7,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,6240cca21e4f7015
+70,6,1,5,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,a92a17a60481a82d
+71,6,2,1,7,Rally Gagnant,Zone 4,7,17,Bandeja,0,True,True,False,Attaque,True,752ecfee96adfc7d
+72,6,2,2,1,Rally Gagnant,Zone 2,1,15,Volée,0,True,True,False,Attaque,True,c91600feb4f84119
+73,6,2,3,7,Service Ace,Zone 1,7,6,Service,0,True,True,False,Service,True,237212e530ad9b07
+74,6,2,4,1,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,b549e04f29d65f8b
+75,6,2,5,7,Rally Gagnant,Zone 3,7,20,Passing Shot,0,True,True,False,Attaque,True,7f2af3189336c312
+76,7,1,1,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,3daf136ef2460ee3
+77,7,1,2,22,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,636bb4cef1b43de7
+78,7,1,3,9,Rally Gagnant,Zone 5,9,19,Smash,0,True,True,False,Attaque,True,3a3c89a317916fcd
+79,7,1,4,22,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,c30488d1018e7023
+80,7,1,5,9,Service Ace,Zone 1,9,7,Service,0,True,True,False,Service,True,d74fba2c09dd059d
+81,7,2,1,22,Rally Gagnant,Zone 4,22,17,Bandeja,0,True,True,False,Attaque,True,37e1704668b78e05
+82,7,2,2,9,Rally Gagnant,Zone 2,9,15,Volée,0,True,True,False,Attaque,True,56779cab6856f922
+83,7,2,3,22,Service Ace,Zone 1,22,6,Service,0,True,True,False,Service,True,61355a1363caaa69
+84,7,2,4,9,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,58efa1b61592247e
+85,7,2,5,22,Rally Gagnant,Zone 3,22,20,Passing Shot,0,True,True,False,Attaque,True,fbd9012c3e06d032
+86,8,1,1,8,Service Ace,Zone 1,8,9,Service,0,True,True,False,Service,True,f8593e47f91e0346
+87,8,1,2,6,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,70f55264f93f02b9
+88,8,1,3,8,Rally Gagnant,Zone 5,8,18,Smash,0,True,True,False,Attaque,True,234722eac68d8a85
+89,8,1,4,6,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,c7de19bd852e5d3b
+90,8,1,5,8,Service Ace,Zone 1,8,8,Service,0,True,True,False,Service,True,7574f854ac82118b
+91,8,2,1,6,Rally Gagnant,Zone 4,6,16,Bandeja,0,True,True,False,Attaque,True,91029a1315f2bf0e
+92,8,2,2,8,Rally Gagnant,Zone 2,8,14,Volée,0,True,True,False,Attaque,True,c8cff7266705ab99
+93,8,2,3,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,9203b6bc6611b922
+94,8,2,4,8,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,aff497aecd578bf8
+95,8,2,5,6,Rally Gagnant,Zone 3,6,19,Passing Shot,0,True,True,False,Attaque,True,946548d5b7312b6e
+96,9,1,1,2,Service Ace,Zone 1,2,8,Service,0,True,True,False,Service,True,ab29f0c8cfdba2df
+97,9,1,2,8,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,157101fa1c5e63df
+98,9,1,3,2,Rally Gagnant,Zone 5,2,20,Smash,0,True,True,False,Attaque,True,0840153de5381eb4
+99,9,1,4,8,Erreur Adverse,Zone 2,0,12,,Filet,True,True,True,Erreur adverse,False,fc9d4bafbaa49df5
+100,9,1,5,2,Service Ace,Zone 1,2,7,Service,0,True,True,False,Service,True,debd13237b08dfc6
+101,9,2,1,8,Rally Gagnant,Zone 4,8,18,Bandeja,0,True,True,False,Attaque,True,648d9a1aeff0f26a
+102,9,2,2,2,Rally Gagnant,Zone 2,2,16,Volée,0,True,True,False,Attaque,True,c40987e24a6504d2
+103,9,2,3,8,Service Ace,Zone 1,8,6,Service,0,True,True,False,Service,True,a8b5acec63cb6182
+104,9,2,4,2,Erreur Adverse,Zone 6,0,11,,Sortie,True,True,True,Erreur adverse,False,83e5a35ca20e61df
+105,9,2,5,8,Rally Gagnant,Zone 3,8,21,Passing Shot,0,True,True,False,Attaque,True,016e3d9abebea568
+106,9,3,1,2,Rally Gagnant,Zone 5,2,19,Amorti,0,True,True,False,Attaque,True,80b640f5ebb7c543
+107,9,3,2,8,Rally Gagnant,Zone 4,8,17,Volée,0,True,True,False,Attaque,True,4b65fc4cb87ae2fb
+108,9,3,3,2,Service Ace,Zone 1,2,8,Service,0,True,True,False,Service,True,8a25454db2b18441
+109,9,3,4,8,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,aa015eb46fb7e075
+110,9,3,5,2,Rally Gagnant,Zone 3,2,22,Smash,0,True,True,False,Attaque,True,01076c4807c09fcb
+111,10,1,1,4,Service Ace,Zone 1,4,9,Service,0,True,True,False,Service,True,5d8f8eff84596864
+112,10,1,2,6,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,fd3fdea9bbf16150
+113,10,1,3,4,Rally Gagnant,Zone 5,4,18,Smash,0,True,True,False,Attaque,True,b70e4f227c9d81d1
+114,10,1,4,6,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,7ddfdc57c1e38734
+115,10,1,5,4,Service Ace,Zone 1,4,8,Service,0,True,True,False,Service,True,f8729b404b486ef9
+116,10,2,1,6,Rally Gagnant,Zone 4,6,17,Bandeja,0,True,True,False,Attaque,True,486ef2fec4f491a6
+117,10,2,2,4,Rally Gagnant,Zone 2,4,15,Volée,0,True,True,False,Attaque,True,eb43250d142b3229
+118,10,2,3,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,41a272269fbef438
+119,10,2,4,4,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,4e1763904cfbe0f1
+120,10,2,5,6,Rally Gagnant,Zone 3,6,20,Passing Shot,0,True,True,False,Attaque,True,d99325406bc94ba8
+121,11,1,1,3,Service Ace,Zone 1,3,8,Service,0,True,True,False,Service,True,a515538d1afeb3cc
+122,11,1,2,7,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,0e6ecf3ce0f53365
+123,11,1,3,3,Rally Gagnant,Zone 5,3,19,Smash,0,True,True,False,Attaque,True,d8febf2e53c75d2a
+124,11,1,4,7,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,8889fc4ffddebe29
+125,11,1,5,3,Service Ace,Zone 1,3,7,Service,0,True,True,False,Service,True,09812bb0e246650b
+126,11,2,1,7,Rally Gagnant,Zone 4,7,18,Bandeja,0,True,True,False,Attaque,True,63ab2f08a7a81992
+127,11,2,2,3,Rally Gagnant,Zone 2,3,16,Volée,0,True,True,False,Attaque,True,85d438cc064844c0
+128,11,2,3,7,Service Ace,Zone 1,7,6,Service,0,True,True,False,Service,True,98258dcf0a5fdf83
+129,11,2,4,3,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,c2d651cbfcfa91ce
+130,11,2,5,7,Rally Gagnant,Zone 3,7,21,Passing Shot,0,True,True,False,Attaque,True,1658402379212b98
+131,12,1,1,4,Service Ace,Zone 1,4,9,Service,0,True,True,False,Service,True,1d2bc917ad866388
+132,12,1,2,3,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,003a8b533a2cb4db
+133,12,1,3,4,Rally Gagnant,Zone 5,4,20,Smash,0,True,True,False,Attaque,True,612125b82f7ee30c
+134,12,1,4,3,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,286899232591cc87
+135,12,1,5,4,Service Ace,Zone 1,4,8,Service,0,True,True,False,Service,True,77f5c13c035b8ec8
+136,12,2,1,3,Rally Gagnant,Zone 4,3,17,Bandeja,0,True,True,False,Attaque,True,6ff38e996491852d
+137,12,2,2,4,Rally Gagnant,Zone 2,4,14,Volée,0,True,True,False,Attaque,True,b7b37046730fd671
+138,12,2,3,3,Service Ace,Zone 1,3,7,Service,0,True,True,False,Service,True,c10fbc8dc4d3e7e7
+139,12,2,4,4,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,b8af557bd303e578
+140,12,2,5,3,Rally Gagnant,Zone 3,3,19,Passing Shot,0,True,True,False,Attaque,True,e63007c0156397c1
+141,13,1,1,2,Service Ace,Zone 1,2,8,Service,0,True,True,False,Service,True,61cf20802278610e
+142,13,1,2,5,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,b1b074c6097fe31f
+143,13,1,3,2,Rally Gagnant,Zone 5,2,18,Smash,0,True,True,False,Attaque,True,5e0f779caa4f9e85
+144,13,1,4,5,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,92c74a675a5f902e
+145,13,1,5,2,Service Ace,Zone 1,2,7,Service,0,True,True,False,Service,True,35ee4aa5488071a9
+146,13,2,1,5,Rally Gagnant,Zone 4,5,17,Bandeja,0,True,True,False,Attaque,True,14f6d57e2a94f549
+147,13,2,2,2,Rally Gagnant,Zone 2,2,15,Volée,0,True,True,False,Attaque,True,6e8ea101d434f6e9
+148,13,2,3,5,Service Ace,Zone 1,5,6,Service,0,True,True,False,Service,True,1e8112ea13c6ae77
+149,13,2,4,2,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,d85ce236f713bf02
+150,13,2,5,5,Rally Gagnant,Zone 3,5,20,Passing Shot,0,True,True,False,Attaque,True,8d2411777693a8bd
+151,14,1,1,1,Service Ace,Zone 1,1,9,Service,0,True,True,False,Service,True,b20bf33f710aa7d0
+152,14,1,2,7,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,fc419ae92612c8a6
+153,14,1,3,1,Rally Gagnant,Zone 5,1,19,Smash,0,True,True,False,Attaque,True,58e58ba365bf286e
+154,14,1,4,7,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,a86118b0767a5d0b
+155,14,1,5,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,b2b0a340d328db98
+156,14,2,1,7,Rally Gagnant,Zone 4,7,18,Bandeja,0,True,True,False,Attaque,True,f37c0718efc7bbb7
+157,14,2,2,1,Rally Gagnant,Zone 2,1,16,Volée,0,True,True,False,Attaque,True,74cce6a85d889280
+158,14,2,3,7,Service Ace,Zone 1,7,7,Service,0,True,True,False,Service,True,a3b6488ca58b5639
+159,14,2,4,1,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,a39ab185b7902bc9
+160,14,2,5,7,Rally Gagnant,Zone 3,7,21,Passing Shot,0,True,True,False,Attaque,True,7ed6156b3f8019b4
+161,15,1,1,3,Service Ace,Zone 1,3,8,Service,0,True,True,False,Service,True,02d60b9173c77089
+162,15,1,2,6,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,f8b17e85547ef04a
+163,15,1,3,3,Rally Gagnant,Zone 5,3,20,Smash,0,True,True,False,Attaque,True,c014b52446a86ff1
+164,15,1,4,6,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,ca5f1dd256728e19
+165,15,1,5,3,Service Ace,Zone 1,3,7,Service,0,True,True,False,Service,True,603202dc597d89af
+166,15,2,1,6,Rally Gagnant,Zone 4,6,17,Bandeja,0,True,True,False,Attaque,True,ed01dde2334616d8
+167,15,2,2,3,Rally Gagnant,Zone 2,3,14,Volée,0,True,True,False,Attaque,True,fb756211ff478fcd
+168,15,2,3,6,Service Ace,Zone 1,6,6,Service,0,True,True,False,Service,True,130463c40408d9fa
+169,15,2,4,3,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,730176dcdd9f98d8
+170,15,2,5,6,Rally Gagnant,Zone 3,6,19,Passing Shot,0,True,True,False,Attaque,True,92ddcfdeef084aef
+171,16,1,1,5,Service Ace,Zone 1,5,9,Service,0,True,True,False,Service,True,10eb109c911ae0cb
+172,16,1,2,9,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,a0267e07b0d4b65e
+173,16,1,3,5,Rally Gagnant,Zone 5,5,18,Smash,0,True,True,False,Attaque,True,0e070a23bbaf82f3
+174,16,1,4,9,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,a3212ddc33f45993
+175,16,1,5,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,0033edac76facdd0
+176,16,2,1,9,Rally Gagnant,Zone 4,9,17,Bandeja,0,True,True,False,Attaque,True,cf289d260a414be1
+177,16,2,2,5,Rally Gagnant,Zone 2,5,15,Volée,0,True,True,False,Attaque,True,d3a871008586fbe6
+178,16,2,3,9,Service Ace,Zone 1,9,7,Service,0,True,True,False,Service,True,234c65cc42e46019
+179,16,2,4,5,Erreur Adverse,Zone 6,0,12,,Sortie,True,True,True,Erreur adverse,False,9a589155c3ece763
+180,16,2,5,9,Rally Gagnant,Zone 3,9,20,Passing Shot,0,True,True,False,Attaque,True,83171ce1c8ada0ea
+181,17,1,1,11,Service Ace,Zone 1,11,8,Service,0,True,True,False,Service,True,1e21555fe757ec08
+182,17,1,2,13,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,e02fd0d89228abce
+183,17,1,3,11,Rally Gagnant,Zone 5,11,19,Smash,0,True,True,False,Attaque,True,3166c2ffccf229f4
+184,17,1,4,13,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,e20dcfee51756532
+185,17,1,5,11,Service Ace,Zone 1,11,7,Service,0,True,True,False,Service,True,e252e8b145cb543c
+186,17,2,1,13,Rally Gagnant,Zone 4,13,18,Bandeja,0,True,True,False,Attaque,True,c10137829af20f21
+187,17,2,2,11,Rally Gagnant,Zone 2,11,16,Volée,0,True,True,False,Attaque,True,419f67a3879cd29f
+188,17,2,3,13,Service Ace,Zone 1,13,6,Service,0,True,True,False,Service,True,15ee26bffb81ec20
+189,17,2,4,11,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,0ac701053b8e37ce
+190,17,2,5,13,Rally Gagnant,Zone 3,13,21,Passing Shot,0,True,True,False,Attaque,True,3cdba4e945721622
+191,18,1,1,5,Service Ace,Zone 1,5,9,Service,0,True,True,False,Service,True,f64c0bd3e1727f27
+192,18,1,2,11,Rally Gagnant,Zone 3,0,15,Volée,0,True,True,False,Attaque,True,b36cd56ecfb437ed
+193,18,1,3,5,Rally Gagnant,Zone 5,5,20,Smash,0,True,True,False,Attaque,True,9ecd882a544e5094
+194,18,1,4,11,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,926c7fc41fe48865
+195,18,1,5,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,f13538ef9b378889
+196,18,2,1,11,Rally Gagnant,Zone 4,11,17,Bandeja,0,True,True,False,Attaque,True,a88989f094301fc1
+197,18,2,2,5,Rally Gagnant,Zone 2,5,14,Volée,0,True,True,False,Attaque,True,3f20c634886267eb
+198,18,2,3,11,Service Ace,Zone 1,11,7,Service,0,True,True,False,Service,True,af0c2044a36483be
+199,18,2,4,5,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,fd41127762c0fba5
+200,18,2,5,11,Rally Gagnant,Zone 3,11,19,Passing Shot,0,True,True,False,Attaque,True,9f81ef351bdb7b07
+201,18,3,1,5,Rally Gagnant,Zone 5,5,18,Amorti,0,True,True,False,Attaque,True,42aa09a80905d1b1
+202,18,3,2,11,Rally Gagnant,Zone 4,11,16,Volée,0,True,True,False,Attaque,True,627196e3d0e429a9
+203,18,3,3,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,019a08a1394f5b0d
+204,18,3,4,11,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,d30755fe3fb387d5
+205,18,3,5,5,Rally Gagnant,Zone 3,5,22,Smash,0,True,True,False,Attaque,True,64bf28d154f0131f
+206,19,1,1,6,Service Ace,Zone 1,6,8,Service,0,True,True,False,Service,True,f63b0f2bec93a1e2
+207,19,1,2,10,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,e1ca822f50f64662
+208,19,1,3,6,Rally Gagnant,Zone 5,6,19,Smash,0,True,True,False,Attaque,True,3297297a18d81169
+209,19,1,4,10,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,a806d6256dec1590
+210,19,1,5,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,63ed5fcc6d71df66
+211,19,2,1,10,Rally Gagnant,Zone 4,10,17,Bandeja,0,True,True,False,Attaque,True,9b1bd11d0859ef9f
+212,19,2,2,6,Rally Gagnant,Zone 2,6,15,Volée,0,True,True,False,Attaque,True,e877663a8d7e7195
+213,19,2,3,10,Service Ace,Zone 1,10,6,Service,0,True,True,False,Service,True,d6bc1c7e727e4ec4
+214,19,2,4,6,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,7622f3aa77bcc3f7
+215,19,2,5,10,Rally Gagnant,Zone 3,10,20,Passing Shot,0,True,True,False,Attaque,True,03f0af877361bcf9
+216,20,1,1,12,Service Ace,Zone 1,12,9,Service,0,True,True,False,Service,True,d35b93f2431246cf
+217,20,1,2,14,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,d16691dab7a4295b
+218,20,1,3,12,Rally Gagnant,Zone 5,12,18,Smash,0,True,True,False,Attaque,True,fc7597cf630ec577
+219,20,1,4,14,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,936e29753330e33c
+220,20,1,5,12,Service Ace,Zone 1,12,8,Service,0,True,True,False,Service,True,c237f17803c87e65
+221,20,2,1,14,Rally Gagnant,Zone 4,14,17,Bandeja,0,True,True,False,Attaque,True,c4bf2908e6492819
+222,20,2,2,12,Rally Gagnant,Zone 2,12,14,Volée,0,True,True,False,Attaque,True,0f3a9d0e0423ebf3
+223,20,2,3,14,Service Ace,Zone 1,14,7,Service,0,True,True,False,Service,True,e13fcd92664b5d66
+224,20,2,4,12,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,ba538443a48adbb3
+225,20,2,5,14,Rally Gagnant,Zone 3,14,21,Passing Shot,0,True,True,False,Attaque,True,e144951af77e61b5
+226,21,1,1,6,Service Ace,Zone 1,6,8,Service,0,True,True,False,Service,True,c22a116c90c6b27c
+227,21,1,2,12,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,e768f861a73c30c3
+228,21,1,3,6,Rally Gagnant,Zone 5,6,19,Smash,0,True,True,False,Attaque,True,94002837e2dbf27f
+229,21,1,4,12,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,0ae12da94109c4f2
+230,21,1,5,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,93b5b2cb9153c80b
+231,21,2,1,12,Rally Gagnant,Zone 4,12,18,Bandeja,0,True,True,False,Attaque,True,e229d7b5a8b9bcb8
+232,21,2,2,6,Rally Gagnant,Zone 2,6,15,Volée,0,True,True,False,Attaque,True,5ffd563734586fe9
+233,21,2,3,12,Service Ace,Zone 1,12,6,Service,0,True,True,False,Service,True,88475ccd9262ab1c
+234,21,2,4,6,Erreur Adverse,Zone 6,0,12,,Sortie,True,True,True,Erreur adverse,False,428eadd59c4c4e82
+235,21,2,5,12,Rally Gagnant,Zone 3,12,20,Passing Shot,0,True,True,False,Attaque,True,3cf8e85bf5332c81
+236,22,1,1,9,Service Ace,Zone 1,9,9,Service,0,True,True,False,Service,True,9166001c61c81b71
+237,22,1,2,15,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,f3aadc257decd019
+238,22,1,3,9,Rally Gagnant,Zone 5,9,18,Smash,0,True,True,False,Attaque,True,1c3e1dde705b94f5
+239,22,1,4,15,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,cc981c9b9797bbe3
+240,22,1,5,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,a0665c64abe69fd4
+241,22,2,1,15,Rally Gagnant,Zone 4,15,17,Bandeja,0,True,True,False,Attaque,True,20e65c539e3b812b
+242,22,2,2,9,Rally Gagnant,Zone 2,9,14,Volée,0,True,True,False,Attaque,True,b25a36b847689670
+243,22,2,3,15,Service Ace,Zone 1,15,7,Service,0,True,True,False,Service,True,c40d7f87ddf0702d
+244,22,2,4,9,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,c8174237fd955821
+245,22,2,5,15,Rally Gagnant,Zone 3,15,19,Passing Shot,0,True,True,False,Attaque,True,ab21d9e8202b88b0
+246,23,1,1,17,Service Ace,Zone 1,17,8,Service,0,True,True,False,Service,True,af5a7f9ad0f1fe60
+247,23,1,2,19,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,66ca8dacc47d6f49
+248,23,1,3,17,Rally Gagnant,Zone 5,17,19,Smash,0,True,True,False,Attaque,True,496c8e9cc8e9549d
+249,23,1,4,19,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,0122d20261fd0324
+250,23,1,5,17,Service Ace,Zone 1,17,7,Service,0,True,True,False,Service,True,582fc8b953fb92c8
+251,23,2,1,19,Rally Gagnant,Zone 4,19,18,Bandeja,0,True,True,False,Attaque,True,0e2ede5dc23f3f60
+252,23,2,2,17,Rally Gagnant,Zone 2,17,15,Volée,0,True,True,False,Attaque,True,76803c4f17fb29e8
+253,23,2,3,19,Service Ace,Zone 1,19,6,Service,0,True,True,False,Service,True,0c31a0221c19dc98
+254,23,2,4,17,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,5ce11d7a6fd789f9
+255,23,2,5,19,Rally Gagnant,Zone 3,19,20,Passing Shot,0,True,True,False,Attaque,True,03fcbab7437e73c4
+256,24,1,1,21,Service Ace,Zone 1,21,9,Service,0,True,True,False,Service,True,efd80f04e20b12fa
+257,24,1,2,23,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,7080e73dab38e2b7
+258,24,1,3,21,Rally Gagnant,Zone 5,21,18,Smash,0,True,True,False,Attaque,True,c704b64964374ef9
+259,24,1,4,23,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,7023675fddaac464
+260,24,1,5,21,Service Ace,Zone 1,21,8,Service,0,True,True,False,Service,True,eadf94f5ea18f9d4
+261,24,2,1,23,Rally Gagnant,Zone 4,23,17,Bandeja,0,True,True,False,Attaque,True,d315afb4ff353bb8
+262,24,2,2,21,Rally Gagnant,Zone 2,21,14,Volée,0,True,True,False,Attaque,True,1e78e45a4fb6a82f
+263,24,2,3,23,Service Ace,Zone 1,23,7,Service,0,True,True,False,Service,True,a8a7632967c32ee2
+264,24,2,4,21,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,6443b6db3986714a
+265,24,2,5,23,Rally Gagnant,Zone 3,23,21,Passing Shot,0,True,True,False,Attaque,True,eaafd125a4a9ce5f
+266,25,1,1,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,bc0ac79cf4a2f21c
+267,25,1,2,17,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,ed4cdba45374c028
+268,25,1,3,9,Rally Gagnant,Zone 5,9,19,Smash,0,True,True,False,Attaque,True,30424ee0fcee4f7f
+269,25,1,4,17,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,9847613ff7ab09b1
+270,25,1,5,9,Service Ace,Zone 1,9,7,Service,0,True,True,False,Service,True,bf750368de517140
+271,25,2,1,17,Rally Gagnant,Zone 4,17,18,Bandeja,0,True,True,False,Attaque,True,6ce8b86313db5e4d
+272,25,2,2,9,Rally Gagnant,Zone 2,9,15,Volée,0,True,True,False,Attaque,True,4a2e13b3456fa625
+273,25,2,3,17,Service Ace,Zone 1,17,6,Service,0,True,True,False,Service,True,26097a1efb52bfaf
+274,25,2,4,9,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,970561b1055fb2cc
+275,25,2,5,17,Rally Gagnant,Zone 3,17,20,Passing Shot,0,True,True,False,Attaque,True,b679eaec881c32e2
+276,25,3,1,9,Rally Gagnant,Zone 5,9,18,Amorti,0,True,True,False,Attaque,True,5bafa0ed711a0545
+277,25,3,2,17,Rally Gagnant,Zone 4,17,16,Volée,0,True,True,False,Attaque,True,d9767439e45bfd33
+278,25,3,3,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,4d9239d3e1be711a
+279,25,3,4,17,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,8bf4d29cc4177647
+280,25,3,5,9,Rally Gagnant,Zone 3,9,22,Smash,0,True,True,False,Attaque,True,800b7cc91e6e1608
+281,26,1,1,9,Service Ace,Zone 1,9,9,Service,0,True,True,False,Service,True,ed53ff2901cd7900
+282,26,1,2,21,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,403b8851a1eea596
+283,26,1,3,9,Rally Gagnant,Zone 5,9,18,Smash,0,True,True,False,Attaque,True,1919bb1b752f0497
+284,26,1,4,21,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,f1215c3abcc4d3d6
+285,26,1,5,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,0eef8d22008af3d3
+286,26,2,1,21,Rally Gagnant,Zone 4,21,17,Bandeja,0,True,True,False,Attaque,True,466df5ef9c064740
+287,26,2,2,9,Rally Gagnant,Zone 2,9,14,Volée,0,True,True,False,Attaque,True,100e8c610f011d8f
+288,26,2,3,21,Service Ace,Zone 1,21,7,Service,0,True,True,False,Service,True,d271c8cdbda532e2
+289,26,2,4,9,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,5f64b52a09c90e5e
+290,26,2,5,21,Rally Gagnant,Zone 3,21,20,Passing Shot,0,True,True,False,Attaque,True,add186d018f01a9a
+291,27,1,1,16,Service Ace,Zone 1,16,8,Service,0,True,True,False,Service,True,fd80fdb486380535
+292,27,1,2,18,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,53121b3d3182eb57
+293,27,1,3,16,Rally Gagnant,Zone 5,16,19,Smash,0,True,True,False,Attaque,True,25b5b7300a855ed3
+294,27,1,4,18,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,7b2c6493f0560c80
+295,27,1,5,16,Service Ace,Zone 1,16,7,Service,0,True,True,False,Service,True,9505cbbc14078c9f
+296,27,2,1,18,Rally Gagnant,Zone 4,18,18,Bandeja,0,True,True,False,Attaque,True,7518f1d064d8cca1
+297,27,2,2,16,Rally Gagnant,Zone 2,16,15,Volée,0,True,True,False,Attaque,True,bdaed54759194808
+298,27,2,3,18,Service Ace,Zone 1,18,6,Service,0,True,True,False,Service,True,c6c5087303a8fd57
+299,27,2,4,16,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,bc98d05e9f28a52b
+300,27,2,5,18,Rally Gagnant,Zone 3,18,21,Passing Shot,0,True,True,False,Attaque,True,db47ef097433095d
+301,28,1,1,20,Service Ace,Zone 1,20,9,Service,0,True,True,False,Service,True,c1705e528048d997
+302,28,1,2,22,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,45932119045c0bfa
+303,28,1,3,20,Rally Gagnant,Zone 5,20,18,Smash,0,True,True,False,Attaque,True,262f01d1a6e4727a
+304,28,1,4,22,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,ce6a8d53af922d6d
+305,28,1,5,20,Service Ace,Zone 1,20,8,Service,0,True,True,False,Service,True,82e14b05f7b709a6
+306,28,2,1,22,Rally Gagnant,Zone 4,22,17,Bandeja,0,True,True,False,Attaque,True,a95b49cf793a70e6
+307,28,2,2,20,Rally Gagnant,Zone 2,20,14,Volée,0,True,True,False,Attaque,True,cda3e05fcb0bf9f2
+308,28,2,3,22,Service Ace,Zone 1,22,7,Service,0,True,True,False,Service,True,fc8ac0e88b3868e0
+309,28,2,4,20,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,f2862a91ceef8975
+310,28,2,5,22,Rally Gagnant,Zone 3,22,20,Passing Shot,0,True,True,False,Attaque,True,c310aa7c43d09899
+311,29,1,1,24,Service Ace,Zone 1,24,8,Service,0,True,True,False,Service,True,a2d3aebc9bb098e7
+312,29,1,2,4,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,0ff89fb342e7959b
+313,29,1,3,24,Rally Gagnant,Zone 5,24,19,Smash,0,True,True,False,Attaque,True,a804531b63a2153b
+314,29,1,4,4,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,7cdb063a170399c2
+315,29,1,5,24,Service Ace,Zone 1,24,7,Service,0,True,True,False,Service,True,1b57aed67e4e85bc
+316,29,2,1,4,Rally Gagnant,Zone 4,4,18,Bandeja,0,True,True,False,Attaque,True,c750ef374cfcdc75
+317,29,2,2,24,Rally Gagnant,Zone 2,24,15,Volée,0,True,True,False,Attaque,True,d26f7fd861a4fd44
+318,29,2,3,4,Service Ace,Zone 1,4,6,Service,0,True,True,False,Service,True,6dd4597b57328a47
+319,29,2,4,24,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,78d13dee6668b89c
+320,29,2,5,4,Rally Gagnant,Zone 3,4,21,Passing Shot,0,True,True,False,Attaque,True,7d9869dec58fff12
+321,30,1,1,16,Service Ace,Zone 1,16,9,Service,0,True,True,False,Service,True,b133349d6759c73b
+322,30,1,2,20,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,0d068808f19b1ca7
+323,30,1,3,16,Rally Gagnant,Zone 5,16,18,Smash,0,True,True,False,Attaque,True,d7491cb36345aeff
+324,30,1,4,20,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,76da20aba27c98c5
+325,30,1,5,16,Service Ace,Zone 1,16,8,Service,0,True,True,False,Service,True,766132b7e9214681
+326,30,2,1,20,Rally Gagnant,Zone 4,20,17,Bandeja,0,True,True,False,Attaque,True,e8f607286e016cb7
+327,30,2,2,16,Rally Gagnant,Zone 2,16,14,Volée,0,True,True,False,Attaque,True,704c59ba3467c54a
+328,30,2,3,20,Service Ace,Zone 1,20,7,Service,0,True,True,False,Service,True,8a3476bd47348ca4
+329,30,2,4,16,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,d5f54f3f04400832
+330,30,2,5,20,Rally Gagnant,Zone 3,20,20,Passing Shot,0,True,True,False,Attaque,True,6194e02ada9d9280
+331,30,3,1,16,Rally Gagnant,Zone 5,16,19,Amorti,0,True,True,False,Attaque,True,5beb6872cd38d80e
+332,30,3,2,20,Rally Gagnant,Zone 4,20,16,Volée,0,True,True,False,Attaque,True,fe03a3905287fa0f
+333,30,3,3,16,Service Ace,Zone 1,16,8,Service,0,True,True,False,Service,True,95ba9f0a893b709f
+334,30,3,4,20,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,9be01c0e71258e13
+335,30,3,5,16,Rally Gagnant,Zone 3,16,22,Smash,0,True,True,False,Attaque,True,22232ed73b2eeb1f
+336,31,1,1,16,Service Ace,Zone 1,16,8,Service,0,True,True,False,Service,True,205c4afd5e5a0256
+337,31,1,2,24,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,f32d59bad5d526a4
+338,31,1,3,16,Rally Gagnant,Zone 5,16,19,Smash,0,True,True,False,Attaque,True,6d78e48f88d7b89a
+339,31,1,4,24,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,830e7e689c08df07
+340,31,1,5,16,Service Ace,Zone 1,16,7,Service,0,True,True,False,Service,True,53b76a8627541966
+341,31,2,1,24,Rally Gagnant,Zone 4,24,18,Bandeja,0,True,True,False,Attaque,True,cb3093ab5c92bf68
+342,31,2,2,16,Rally Gagnant,Zone 2,16,15,Volée,0,True,True,False,Attaque,True,df03655b319abc72
+343,31,2,3,24,Service Ace,Zone 1,24,6,Service,0,True,True,False,Service,True,ce2e311ebcaf32e8
+344,31,2,4,16,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,428fe5265695db5a
+345,31,2,5,24,Rally Gagnant,Zone 3,24,21,Passing Shot,0,True,True,False,Attaque,True,01b4fdb7c764266f
+346,32,1,1,1,Service Ace,Zone 1,1,9,Service,0,True,True,False,Service,True,13ebd9278eea6aa5
+347,32,1,2,3,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,98c67a472c7ea1d4
+348,32,1,3,1,Rally Gagnant,Zone 5,1,18,Smash,0,True,True,False,Attaque,True,6c646425b11cbe2f
+349,32,1,4,3,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,87bdd16457821975
+350,32,1,5,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,d217e69a2119e98c
+351,32,2,1,3,Rally Gagnant,Zone 4,3,17,Bandeja,0,True,True,False,Attaque,True,03926c953b5a4352
+352,32,2,2,1,Rally Gagnant,Zone 2,1,14,Volée,0,True,True,False,Attaque,True,e99a232338af4683
+353,32,2,3,3,Service Ace,Zone 1,3,7,Service,0,True,True,False,Service,True,ded1b8cfed1f3abe
+354,32,2,4,1,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,499e13de12cdcae6
+355,32,2,5,3,Rally Gagnant,Zone 3,3,20,Passing Shot,0,True,True,False,Attaque,True,0514c97c7643fd8d
+356,33,1,1,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,38cb1285cb4453fb
+357,33,1,2,7,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,7d200aa9676470d7
+358,33,1,3,5,Rally Gagnant,Zone 5,5,19,Smash,0,True,True,False,Attaque,True,1d1ee62c476b080c
+359,33,1,4,7,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,d30547374e67d139
+360,33,1,5,5,Service Ace,Zone 1,5,7,Service,0,True,True,False,Service,True,8421f12a0cbedb4e
+361,33,2,1,7,Rally Gagnant,Zone 4,7,18,Bandeja,0,True,True,False,Attaque,True,fbf92cd536fce92e
+362,33,2,2,5,Rally Gagnant,Zone 2,5,15,Volée,0,True,True,False,Attaque,True,b0c327afc177c831
+363,33,2,3,7,Service Ace,Zone 1,7,6,Service,0,True,True,False,Service,True,7186ca65e32da3d4
+364,33,2,4,5,Erreur Adverse,Zone 6,0,12,,Sortie,True,True,True,Erreur adverse,False,7b20c146b1f70bb8
+365,33,2,5,7,Rally Gagnant,Zone 3,7,21,Passing Shot,0,True,True,False,Attaque,True,f37826d4bf45fcae
+366,34,1,1,9,Service Ace,Zone 1,9,9,Service,0,True,True,False,Service,True,9375eea69fabd8c7
+367,34,1,2,11,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,c0b6e08ae7ee6da6
+368,34,1,3,9,Rally Gagnant,Zone 5,9,18,Smash,0,True,True,False,Attaque,True,4775fc1f44f9a0e1
+369,34,1,4,11,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,14b29b6cf138709d
+370,34,1,5,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,5fe9e3d0a510cda7
+371,34,2,1,11,Rally Gagnant,Zone 4,11,17,Bandeja,0,True,True,False,Attaque,True,08eee3b447affbeb
+372,34,2,2,9,Rally Gagnant,Zone 2,9,14,Volée,0,True,True,False,Attaque,True,98a09a49bcf02ec5
+373,34,2,3,11,Service Ace,Zone 1,11,7,Service,0,True,True,False,Service,True,8b407d4ce61856a3
+374,34,2,4,9,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,4c10a066aba23619
+375,34,2,5,11,Rally Gagnant,Zone 3,11,20,Passing Shot,0,True,True,False,Attaque,True,6122ad19a25c873a
+376,35,1,1,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,94fff3f4b7029ad9
+377,35,1,2,5,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,d2b74ff17e3439d9
+378,35,1,3,1,Rally Gagnant,Zone 5,1,19,Smash,0,True,True,False,Attaque,True,8321f55839d3a55a
+379,35,1,4,5,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,7e5de09b8a767942
+380,35,1,5,1,Service Ace,Zone 1,1,7,Service,0,True,True,False,Service,True,e9ef6002b559ac67
+381,35,2,1,5,Rally Gagnant,Zone 4,5,18,Bandeja,0,True,True,False,Attaque,True,232468891c7be545
+382,35,2,2,1,Rally Gagnant,Zone 2,1,15,Volée,0,True,True,False,Attaque,True,d09fe95bad22b40f
+383,35,2,3,5,Service Ace,Zone 1,5,6,Service,0,True,True,False,Service,True,20b186895676296d
+384,35,2,4,1,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,8eb71c63b71417e6
+385,35,2,5,5,Rally Gagnant,Zone 3,5,21,Passing Shot,0,True,True,False,Attaque,True,4fbe0ead3bd6c1a7
+386,35,3,1,1,Rally Gagnant,Zone 5,1,18,Amorti,0,True,True,False,Attaque,True,d619c06473a57e04
+387,35,3,2,5,Rally Gagnant,Zone 4,5,16,Volée,0,True,True,False,Attaque,True,23ee6ca4a29ff176
+388,35,3,3,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,4f7ac6213f4c865e
+389,35,3,4,5,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,69e7a53ec4650e8e
+390,35,3,5,1,Rally Gagnant,Zone 3,1,22,Smash,0,True,True,False,Attaque,True,63e95fa1dfdeeca8
+391,36,1,1,1,Service Ace,Zone 1,1,9,Service,0,True,True,False,Service,True,3ceb2043cd8c5853
+392,36,1,2,9,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,8f34b4aa6ee7390e
+393,36,1,3,1,Rally Gagnant,Zone 5,1,18,Smash,0,True,True,False,Attaque,True,214c8262b7084c9f
+394,36,1,4,9,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,bfce8052162b01cd
+395,36,1,5,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,2d549c219e1c377e
+396,36,2,1,9,Rally Gagnant,Zone 4,9,17,Bandeja,0,True,True,False,Attaque,True,7e5aa7527e55f400
+397,36,2,2,1,Rally Gagnant,Zone 2,1,14,Volée,0,True,True,False,Attaque,True,06c38936c975b819
+398,36,2,3,9,Service Ace,Zone 1,9,7,Service,0,True,True,False,Service,True,1a68e11f788f81b4
+399,36,2,4,1,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,5677eca58c5d2774
+400,36,2,5,9,Rally Gagnant,Zone 3,9,20,Passing Shot,0,True,True,False,Attaque,True,eb7c05ddfe9e2f53
+401,37,1,1,26,Service Ace,Zone 1,26,8,Service,0,True,True,False,Service,True,438ba5d25af3e87c
+402,37,1,2,28,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,60462af1c562763a
+403,37,1,3,26,Rally Gagnant,Zone 5,26,19,Smash,0,True,True,False,Attaque,True,e1e131b976954c33
+404,37,1,4,28,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,e85eac1668cfeb99
+405,37,1,5,26,Service Ace,Zone 1,26,7,Service,0,True,True,False,Service,True,6540c56b2a60efc6
+406,37,2,1,28,Rally Gagnant,Zone 4,28,18,Bandeja,0,True,True,False,Attaque,True,2aad3fca9fef61fb
+407,37,2,2,26,Rally Gagnant,Zone 2,26,15,Volée,0,True,True,False,Attaque,True,72a8121f75fd2c9f
+408,37,2,3,28,Service Ace,Zone 1,28,6,Service,0,True,True,False,Service,True,f41691f72d55a016
+409,37,2,4,26,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,0f237d667fc2a0d8
+410,37,2,5,28,Rally Gagnant,Zone 3,28,21,Passing Shot,0,True,True,False,Attaque,True,6acba1cd2bb8ef54
+411,38,1,1,30,Service Ace,Zone 1,30,9,Service,0,True,True,False,Service,True,6db73bb8120261a9
+412,38,1,2,32,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,0a93dc67af3ec452
+413,38,1,3,30,Rally Gagnant,Zone 5,30,18,Smash,0,True,True,False,Attaque,True,c6ef7470373f7480
+414,38,1,4,32,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,da0af0753f5e1b14
+415,38,1,5,30,Service Ace,Zone 1,30,8,Service,0,True,True,False,Service,True,7fcb15a8c50cf21d
+416,38,2,1,32,Rally Gagnant,Zone 4,32,17,Bandeja,0,True,True,False,Attaque,True,724f73ef8c05b798
+417,38,2,2,30,Rally Gagnant,Zone 2,30,14,Volée,0,True,True,False,Attaque,True,02e167f0159b4bb8
+418,38,2,3,32,Service Ace,Zone 1,32,7,Service,0,True,True,False,Service,True,8b307da336fb18f7
+419,38,2,4,30,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,e2de4e5f6b13a2d9
+420,38,2,5,32,Rally Gagnant,Zone 3,32,20,Passing Shot,0,True,True,False,Attaque,True,5a97965e3b072dc4
+421,39,1,1,26,Service Ace,Zone 1,26,8,Service,0,True,True,False,Service,True,848f918a4dec0e9d
+422,39,1,2,30,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,8f88878e7d0d2130
+423,39,1,3,26,Rally Gagnant,Zone 5,26,19,Smash,0,True,True,False,Attaque,True,7578b8387137f364
+424,39,1,4,30,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,3d8cad9965d4b415
+425,39,1,5,26,Service Ace,Zone 1,26,7,Service,0,True,True,False,Service,True,91c90f590b0b7bb4
+426,39,2,1,30,Rally Gagnant,Zone 4,30,18,Bandeja,0,True,True,False,Attaque,True,09f92039ccf47aab
+427,39,2,2,26,Rally Gagnant,Zone 2,26,15,Volée,0,True,True,False,Attaque,True,3612feba77a80103
+428,39,2,3,30,Service Ace,Zone 1,30,6,Service,0,True,True,False,Service,True,69303cd14cb4025f
+429,39,2,4,26,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,d0ced205fb4ecc71
+430,39,2,5,30,Rally Gagnant,Zone 3,30,21,Passing Shot,0,True,True,False,Attaque,True,2233fc0c72114e96
+431,39,3,1,26,Rally Gagnant,Zone 5,26,18,Amorti,0,True,True,False,Attaque,True,912278f67f3d6694
+432,39,3,2,30,Rally Gagnant,Zone 4,30,16,Volée,0,True,True,False,Attaque,True,efd36f8dda94b575
+433,39,3,3,26,Service Ace,Zone 1,26,8,Service,0,True,True,False,Service,True,246f674ec142ef9c
+434,39,3,4,30,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,71e81a6a280e70f8
+435,39,3,5,26,Rally Gagnant,Zone 3,26,22,Smash,0,True,True,False,Attaque,True,c9628fdd005394af
+436,40,1,1,27,Service Ace,Zone 1,27,9,Service,0,True,True,False,Service,True,dbd7ea6866785647
+437,40,1,2,29,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,bef2377a20061a8c
+438,40,1,3,27,Rally Gagnant,Zone 5,27,18,Smash,0,True,True,False,Attaque,True,4b512b8551582444
+439,40,1,4,29,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,df5f4c0c0ef0cfbb
+440,40,1,5,27,Service Ace,Zone 1,27,8,Service,0,True,True,False,Service,True,6b8bf5eff2f71f21
+441,40,2,1,29,Rally Gagnant,Zone 4,29,17,Bandeja,0,True,True,False,Attaque,True,1b9e174acd6da593
+442,40,2,2,27,Rally Gagnant,Zone 2,27,14,Volée,0,True,True,False,Attaque,True,fe387368a90fc1b3
+443,40,2,3,29,Service Ace,Zone 1,29,7,Service,0,True,True,False,Service,True,429720251f4b390a
+444,40,2,4,27,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,d79853d4d22ea387
+445,40,2,5,29,Rally Gagnant,Zone 3,29,20,Passing Shot,0,True,True,False,Attaque,True,ec8931f7c6d43cc8
+446,41,1,1,31,Service Ace,Zone 1,31,8,Service,0,True,True,False,Service,True,3a99e51426afd6ea
+447,41,1,2,33,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,94a4d8643e57d85a
+448,41,1,3,31,Rally Gagnant,Zone 5,31,19,Smash,0,True,True,False,Attaque,True,c15f3b4d5aa64f59
+449,41,1,4,33,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,d6198da0c761901a
+450,41,1,5,31,Service Ace,Zone 1,31,7,Service,0,True,True,False,Service,True,c5f383803f2e5fa2
+451,41,2,1,33,Rally Gagnant,Zone 4,33,18,Bandeja,0,True,True,False,Attaque,True,216bf87f830c25c9
+452,41,2,2,31,Rally Gagnant,Zone 2,31,15,Volée,0,True,True,False,Attaque,True,709dbb2860cea331
+453,41,2,3,33,Service Ace,Zone 1,33,6,Service,0,True,True,False,Service,True,913c4e70f1a71291
+454,41,2,4,31,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,4313ef2082b6ccc0
+455,41,2,5,33,Rally Gagnant,Zone 3,33,21,Passing Shot,0,True,True,False,Attaque,True,1ebd40086182310e
+456,42,1,1,35,Service Ace,Zone 1,35,9,Service,0,True,True,False,Service,True,bbb8fcadb9149ad4
+457,42,1,2,37,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,32069297db3dbc6c
+458,42,1,3,35,Rally Gagnant,Zone 5,35,18,Smash,0,True,True,False,Attaque,True,d7078a79fcc5fcd8
+459,42,1,4,37,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,b0c645a307203cf1
+460,42,1,5,35,Service Ace,Zone 1,35,8,Service,0,True,True,False,Service,True,ea91c0d224b76b51
+461,42,2,1,37,Rally Gagnant,Zone 4,37,17,Bandeja,0,True,True,False,Attaque,True,bddecfa8e14a165e
+462,42,2,2,35,Rally Gagnant,Zone 2,35,14,Volée,0,True,True,False,Attaque,True,811566da4e7d038f
+463,42,2,3,37,Service Ace,Zone 1,37,7,Service,0,True,True,False,Service,True,dbf08d19d6de6dc8
+464,42,2,4,35,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,55eba2adc9063616
+465,42,2,5,37,Rally Gagnant,Zone 3,37,20,Passing Shot,0,True,True,False,Attaque,True,fa3e61a862f035c2
+466,43,1,1,38,Service Ace,Zone 1,38,8,Service,0,True,True,False,Service,True,8f1ff1beedf525f4
+467,43,1,2,40,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,b98532b16fbae2c4
+468,43,1,3,38,Rally Gagnant,Zone 5,38,19,Smash,0,True,True,False,Attaque,True,a85bc65dccdfdb9c
+469,43,1,4,40,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,7dc1db371e2964b8
+470,43,1,5,38,Service Ace,Zone 1,38,7,Service,0,True,True,False,Service,True,acf33ef2abd33827
+471,43,2,1,40,Rally Gagnant,Zone 4,40,18,Bandeja,0,True,True,False,Attaque,True,0ced1a56a750e921
+472,43,2,2,38,Rally Gagnant,Zone 2,38,15,Volée,0,True,True,False,Attaque,True,dcaf4fee3b53daa4
+473,43,2,3,40,Service Ace,Zone 1,40,6,Service,0,True,True,False,Service,True,b8f106eed1cbe6e6
+474,43,2,4,38,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,9b5dc56f190ee25a
+475,43,2,5,40,Rally Gagnant,Zone 3,40,21,Passing Shot,0,True,True,False,Attaque,True,b48246c54e00f502
+476,44,1,1,27,Service Ace,Zone 1,27,9,Service,0,True,True,False,Service,True,54e0639a98c930c2
+477,44,1,2,31,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,264cb0054404fb5c
+478,44,1,3,27,Rally Gagnant,Zone 5,27,18,Smash,0,True,True,False,Attaque,True,0459f6fe0700889a
+479,44,1,4,31,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,30b5e164e6ef00df
+480,44,1,5,27,Service Ace,Zone 1,27,8,Service,0,True,True,False,Service,True,1c0972aeb1a2e09c
+481,44,2,1,31,Rally Gagnant,Zone 4,31,17,Bandeja,0,True,True,False,Attaque,True,f5c22442744e6b88
+482,44,2,2,27,Rally Gagnant,Zone 2,27,14,Volée,0,True,True,False,Attaque,True,82c51d040c12af3b
+483,44,2,3,31,Service Ace,Zone 1,31,7,Service,0,True,True,False,Service,True,96213dc5f63500fd
+484,44,2,4,27,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,ffe31dd633ce4633
+485,44,2,5,31,Rally Gagnant,Zone 3,31,20,Passing Shot,0,True,True,False,Attaque,True,1e38ead4bfd9ecc4
+486,45,1,1,1,Service Ace,Zone 1,1,8,Service,0,True,True,False,Service,True,f2f0356667bcd574
+487,45,1,2,3,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,549c6615307f473a
+488,45,1,3,1,Rally Gagnant,Zone 5,1,19,Smash,0,True,True,False,Attaque,True,966e66bfc6e4f14c
+489,45,1,4,3,Erreur Adverse,Zone 2,0,11,,Filet,True,True,True,Erreur adverse,False,7f0a4057a40f8afb
+490,45,1,5,1,Service Ace,Zone 1,1,7,Service,0,True,True,False,Service,True,522940043f95b486
+491,45,2,1,3,Rally Gagnant,Zone 4,3,18,Bandeja,0,True,True,False,Attaque,True,8d3bef752a6135ba
+492,45,2,2,1,Rally Gagnant,Zone 2,1,15,Volée,0,True,True,False,Attaque,True,c420bf1982d917a9
+493,45,2,3,3,Service Ace,Zone 1,3,6,Service,0,True,True,False,Service,True,d326309a31b56e85
+494,45,2,4,1,Erreur Adverse,Zone 6,0,12,,Sortie,True,True,True,Erreur adverse,False,1d23c58ee3bcabb4
+495,45,2,5,3,Rally Gagnant,Zone 3,3,21,Passing Shot,0,True,True,False,Attaque,True,5a2406f987bcee18
+496,46,1,1,5,Service Ace,Zone 1,5,9,Service,0,True,True,False,Service,True,ce7d9a5c9b52dee3
+497,46,1,2,7,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,706e75bfd9136954
+498,46,1,3,5,Rally Gagnant,Zone 5,5,18,Smash,0,True,True,False,Attaque,True,7ede39ec34b1f090
+499,46,1,4,7,Erreur Adverse,Zone 2,0,10,,Double Faute,True,True,True,Erreur adverse,False,31f977cf6662b23a
+500,46,1,5,5,Service Ace,Zone 1,5,8,Service,0,True,True,False,Service,True,8c34c9bc65800d7d
+501,46,2,1,7,Rally Gagnant,Zone 4,7,17,Bandeja,0,True,True,False,Attaque,True,3404aa6717fbd895
+502,46,2,2,5,Rally Gagnant,Zone 2,5,14,Volée,0,True,True,False,Attaque,True,004d7e4d1f8a0a10
+503,46,2,3,7,Service Ace,Zone 1,7,7,Service,0,True,True,False,Service,True,9ac70a0c320a3333
+504,46,2,4,5,Erreur Adverse,Zone 6,0,13,,Filet,True,True,True,Erreur adverse,False,4d5f6b8142dade29
+505,46,2,5,7,Rally Gagnant,Zone 3,7,20,Passing Shot,0,True,True,False,Attaque,True,b3b0b02bd5510131
+506,47,1,1,9,Service Ace,Zone 1,9,8,Service,0,True,True,False,Service,True,56f736f6b1ad24f7
+507,47,1,2,11,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,46cb65692743e458
+508,47,1,3,9,Rally Gagnant,Zone 5,9,19,Smash,0,True,True,False,Attaque,True,caa90548cf5c823b
+509,47,1,4,11,Erreur Adverse,Zone 2,0,11,,Sortie,True,True,True,Erreur adverse,False,35f153d4927ff231
+510,47,1,5,9,Service Ace,Zone 1,9,7,Service,0,True,True,False,Service,True,3129d44f2c89701c
+511,47,2,1,11,Rally Gagnant,Zone 4,11,18,Bandeja,0,True,True,False,Attaque,True,5e23d265feef1ad5
+512,47,2,2,9,Rally Gagnant,Zone 2,9,15,Volée,0,True,True,False,Attaque,True,218dabc9490aa940
+513,47,2,3,11,Service Ace,Zone 1,11,6,Service,0,True,True,False,Service,True,db92e31b807c666f
+514,47,2,4,9,Erreur Adverse,Zone 6,0,12,,Double Faute,True,True,True,Erreur adverse,False,5f5344be2bc369e5
+515,47,2,5,11,Rally Gagnant,Zone 3,11,21,Passing Shot,0,True,True,False,Attaque,True,61181305b049c277
+516,48,1,1,4,Service Ace,Zone 1,4,9,Service,0,True,True,False,Service,True,aa02704b6bb12b29
+517,48,1,2,6,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,1c7f5c1949c843a0
+518,48,1,3,4,Rally Gagnant,Zone 5,4,18,Smash,0,True,True,False,Attaque,True,555b8fc4c2b999b4
+519,48,1,4,6,Erreur Adverse,Zone 2,0,10,,Filet,True,True,True,Erreur adverse,False,29ea8373742abde9
+520,48,1,5,4,Service Ace,Zone 1,4,8,Service,0,True,True,False,Service,True,d9d6feff3ef072bf
+521,48,2,1,6,Rally Gagnant,Zone 4,6,17,Bandeja,0,True,True,False,Attaque,True,61ca8d13a188fe52
+522,48,2,2,4,Rally Gagnant,Zone 2,4,14,Volée,0,True,True,False,Attaque,True,a14e31c75253b1ee
+523,48,2,3,6,Service Ace,Zone 1,6,7,Service,0,True,True,False,Service,True,f9c520a275834c38
+524,48,2,4,4,Erreur Adverse,Zone 6,0,13,,Sortie,True,True,True,Erreur adverse,False,5288c280a21f4c40
+525,48,2,5,6,Rally Gagnant,Zone 3,6,20,Passing Shot,0,True,True,False,Attaque,True,262a037756a5102e
+526,49,1,1,8,Service Ace,Zone 1,8,8,Service,0,True,True,False,Service,True,b6e23e5cfa00f457
+527,49,1,2,10,Rally Gagnant,Zone 3,0,17,Volée,0,True,True,False,Attaque,True,7fae0857f4d36333
+528,49,1,3,8,Rally Gagnant,Zone 5,8,19,Smash,0,True,True,False,Attaque,True,45d37d44b7cb8a69
+529,49,1,4,10,Erreur Adverse,Zone 2,0,11,,Double Faute,True,True,True,Erreur adverse,False,95f2ebd9fd0e8ec8
+530,49,1,5,8,Service Ace,Zone 1,8,7,Service,0,True,True,False,Service,True,5871e29930cb846b
+531,49,2,1,10,Rally Gagnant,Zone 4,10,18,Bandeja,0,True,True,False,Attaque,True,47cd0ab3d84e5c72
+532,49,2,2,8,Rally Gagnant,Zone 2,8,15,Volée,0,True,True,False,Attaque,True,9bf469d98a094558
+533,49,2,3,10,Service Ace,Zone 1,10,6,Service,0,True,True,False,Service,True,30d0ef12c7a2db54
+534,49,2,4,8,Erreur Adverse,Zone 6,0,12,,Filet,True,True,True,Erreur adverse,False,a12d193fb7ae6792
+535,49,2,5,10,Rally Gagnant,Zone 3,10,21,Passing Shot,0,True,True,False,Attaque,True,2fd248fd9a159bc4
+536,50,1,1,12,Service Ace,Zone 1,12,9,Service,0,True,True,False,Service,True,c8d0870de26e9347
+537,50,1,2,14,Rally Gagnant,Zone 3,0,16,Volée,0,True,True,False,Attaque,True,9be2c95cf46c3597
+538,50,1,3,12,Rally Gagnant,Zone 5,12,18,Smash,0,True,True,False,Attaque,True,5a0d4852da3ff411
+539,50,1,4,14,Erreur Adverse,Zone 2,0,10,,Sortie,True,True,True,Erreur adverse,False,01191b3b4f399e65
+540,50,1,5,12,Service Ace,Zone 1,12,8,Service,0,True,True,False,Service,True,8bb35618a3193fb9
+541,50,2,1,14,Rally Gagnant,Zone 4,14,17,Bandeja,0,True,True,False,Attaque,True,cf0029b7f96479b8
+542,50,2,2,12,Rally Gagnant,Zone 2,12,14,Volée,0,True,True,False,Attaque,True,fd731fbd5affb4d4
+543,50,2,3,14,Service Ace,Zone 1,14,7,Service,0,True,True,False,Service,True,159d08734abc6c4c
+544,50,2,4,12,Erreur Adverse,Zone 6,0,13,,Double Faute,True,True,True,Erreur adverse,False,21828e514e0ced07
+545,50,2,5,14,Rally Gagnant,Zone 3,14,20,Passing Shot,0,True,True,False,Attaque,True,c71377a0b7e4c079
